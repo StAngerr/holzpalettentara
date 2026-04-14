@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Wood Pallets & Euro Pallets – Pallet Supplier Germany | TARA",
+    "description": "Holz, Paletten TARA – your pallet supplier in Western Germany. Euro pallets, one-way pallets and reusable pallets from Eastern Europe. Fast delivery, fair prices.",
+    "keywords": "wood pallets, euro pallets, pallet trading, pallet supplier Germany, wholesale pallets Europe, one-way pallets, reusable pallets, EPAL pallets",
+    "canonical": "https://holzpalettentara.de/en/",
+    "ogTitle": "Wood Pallets & Euro Pallets – Pallet Supplier Germany | TARA",
+    "ogDescription": "Euro pallets, one-way pallets and reusable pallets from Eastern Europe. Fast delivery and fair prices from Holz, Paletten TARA.",
+    "ogLocale": "en_US",
+    "assetBase": "../"
+  },
+  "langSelected": {
+    "de": "",
+    "en": "selected",
+    "pl": "",
+    "fr": ""
+  },
+  "schema": {
+    "orgDescription": "Pallet trading in Western Germany – euro pallets, one-way pallets and reusable pallets from Eastern Europe.",
+    "addressRegion": "Western Germany",
+    "webPageName": "Wood Pallets & Euro Pallets – Pallet Supplier Germany | TARA",
+    "webPageDescription": "Holz, Paletten TARA – your pallet supplier in Western Germany. Euro pallets, one-way pallets and reusable pallets from Eastern Europe."
+  },
+  "nav": {
+    "ariaLabel": "Main navigation",
+    "about": "About us",
+    "services": "Services",
+    "partners": "Partners",
+    "map": "Locations",
+    "supplier": "Become a supplier",
+    "contact": "Contact"
+  },
+  "hero": {
+    "heading": "Wood pallets you can count on",
+    "cta": "Contact us"
+  },
+  "about": {
+    "heading": "About our company",
+    "p1": "We are an experienced and reliable company based in Western Germany, specialising in the buying and selling of pallets for companies across a wide range of industries. For many years we have supported our customers with tailored solutions in pallet logistics, quality assurance and international supply chains.",
+    "p2": "Our service covers the entire process — from contract drafting and delivery organisation to the provision of all required documents, customs clearance and transport logistics.",
+    "p3": "Our suppliers come from Eastern Europe, where we maintain long-standing partnerships. All products meet the highest quality standards, combining competitiveness with reliability. We guarantee fast delivery times and on-time fulfilment.",
+    "listHeading": "What sets us apart:",
+    "li1": "Many years of experience in international pallet trading",
+    "li2": "Flexible solutions for different industries and requirements",
+    "li3": "High quality and safety standards",
+    "li4": "Fair and transparent pricing",
+    "li5": "Sustainable and responsible sourcing",
+    "li6": "Personal support and individual advice for every customer",
+    "p4": "We see ourselves as a strong partner for your business — flexible, transparent and always focused on reliably meeting your logistics needs.",
+    "stat1": "Years on the market",
+    "stat2": "Completed projects"
+  },
+  "services": {
+    "heading": "Our services",
+    "logistics": {
+      "imgAlt": "Truck with EPAL euro pallets on the motorway – pallet delivery and logistics",
+      "title": "Logistics",
+      "li1": "Fast delivery",
+      "li2": "Reliable transport",
+      "li3": "Precise planning",
+      "li4": "Europe-wide reach"
+    },
+    "retail": {
+      "imgAlt": "Pallet warehouse with one-way and reusable pallets",
+      "title": "Retail",
+      "li1": "Flexible quantities",
+      "li2": "Fair prices",
+      "li3": "Immediately available",
+      "li4": "Customer-oriented"
+    },
+    "distribution": {
+      "imgAlt": "Pallet delivery and logistics for wholesale",
+      "title": "Distribution",
+      "li1": "Efficient processes",
+      "li2": "Personal service",
+      "li3": "Direct contact"
+    },
+    "warehouse": {
+      "imgAlt": "Warehouse for wood pallets and euro pallets",
+      "title": "Warehousing",
+      "li1": "Large capacities",
+      "li2": "Secure storage",
+      "li3": "Fast throughput",
+      "li4": "Permanent availability"
+    }
+  },
+  "partners": {
+    "heading": "Our partners",
+    "p1": "We work with both large corporations and small and medium-sized enterprises. We take an individual approach to each customer and remain deliberately flexible in planning, quantities and delivery windows.",
+    "p2": "Our team adapts quickly to specific requirements and delivers a consistently high-quality, on-time service in pallet trading.",
+    "tag1": "Industry",
+    "tag2": "Logistics",
+    "tag3": "Food",
+    "tag4": "Trade",
+    "tag5": "Production",
+    "card1": {
+      "name": "Logistics partner",
+      "alt": "Partner from the logistics sector in pallet trading"
+    },
+    "card2": {
+      "name": "Wholesale",
+      "alt": "Partner from the wholesale sector for wood pallets"
+    },
+    "card3": {
+      "name": "Industry",
+      "alt": "Partner from the industrial sector for euro pallets"
+    },
+    "card4": {
+      "name": "Retail",
+      "alt": "Partner from the retail sector for reusable pallets"
+    },
+    "card5": {
+      "name": "Food",
+      "alt": "Partner from the food sector requiring wood pallets"
+    },
+    "cta": "Become a partner"
+  },
+  "map": {
+    "heading": "International service across Europe",
+    "description": "We provide services in various European countries including Germany, Poland, Ukraine and Belarus.",
+    "svgAriaLabel": "Map of Europe showing pallet trading locations in Germany, Poland, Ukraine and Belarus"
+  },
+  "supplier": {
+    "heading": "Become a supplier",
+    "intro": "We are always looking for reliable, quality-conscious suppliers. Join our network and supply us with high-quality EPAL euro pallets.",
+    "certCard": {
+      "heading": "EPAL certification & EU standards",
+      "li1": "Valid EPAL licence and IPPC marking (heat treatment HT per ISPM 15)",
+      "li2": "Compliance with EN\u00a013698-1 (dimensions 800\u00a0×\u00a01200\u00a0mm, tolerances maintained)",
+      "li3": "Compliance with the EU Timber Regulation (EUTR / EU 995/2010) — full traceability of the wood",
+      "li4": "Load capacity: min. 1,500\u00a0kg static, 1,000\u00a0kg dynamic, 750\u00a0kg on a rack",
+      "li5": "Sustainable wood from certified forestry (FSC® or PEFC™ preferred)"
+    },
+    "qualityCard": {
+      "heading": "Our quality requirements",
+      "li1": "New or carefully repaired pallets only — no low-quality repairs using non-certified material",
+      "li2": "Clean, dry and mould-free goods — maximum wood moisture content 22\u00a0%",
+      "li3": "Clear sorting by quality class (A, B, C) and transparent documentation per delivery",
+      "li4": "Reliable delivery capability, fixed quantities and adherence to agreed delivery dates",
+      "li5": "Valid company documents: commercial register extract, VAT ID and export licences"
+    },
+    "stepsHeading": "How to become our supplier",
+    "step1": {
+      "title": "Get in touch",
+      "desc": "Send us a brief enquiry with information about your company and your capacities."
+    },
+    "step2": {
+      "title": "Review & certification",
+      "desc": "We carefully check your EPAL certificates, production documents and quality records."
+    },
+    "step3": {
+      "title": "Sample delivery",
+      "desc": "After a positive review we request a sample delivery and evaluate the pallet quality on site."
+    },
+    "step4": {
+      "title": "Partnership",
+      "desc": "Once the quality check is passed, we conclude a long-term supply contract with fair terms."
+    },
+    "ctaHeading": "Ready to become our supplier?",
+    "ctaSubtext": "Contact us today — we look forward to a long-term, trust-based collaboration.",
+    "ctaBtn": "Get in touch now"
+  },
+  "footer": {
+    "contactHeading": "Contact details",
+    "contactSubtext": "You can reach us directly by email or quickly via our contact form.",
+    "emailLabel": "Email",
+    "formPrompt": "Or by filling in our form:",
+    "formBtn": "Open contact form",
+    "navAriaLabel": "Footer navigation",
+    "copyright": "All rights reserved."
+  },
+  "modal": {
+    "heading": "Contact us",
+    "closeLabel": "Close dialog",
+    "typePrivate": "Private person",
+    "typeCompany": "Business",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "companyName": "Company name",
+    "companyWebsite": "Website",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Your message",
+    "submit": "Send message"
+  },
+  "js": {
+    "rateLimitAlert": "You have already sent several requests. Please try again later.",
+    "rateLimitStatus": "Maximum number of requests reached. Please try again in 24 hours.",
+    "sending": "Sending...",
+    "successMsg": "Message sent successfully!",
+    "errorMsg": "Error sending message. Please try again."
+  }
+}

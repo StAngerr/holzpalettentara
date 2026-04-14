@@ -4,11 +4,16 @@
   "description": "Lnading page",
   "main": "index.html",
   "scripts": {
+    "build": "node build.js",
+    "deploy": "node build.js && gh-pages -d dist",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }

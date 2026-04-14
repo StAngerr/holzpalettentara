@@ -190,6 +190,14 @@
         left: 120px;
         bottom: -100px;
       }
+      .matrix.supplier1 {
+        top: 80px;
+        right: 60px;
+      }
+      .matrix.supplier2 {
+        bottom: 60px;
+        left: 60px;
+      }
     </style>
     <style>
       html,
@@ -470,6 +478,15 @@
         .matrix.map2 {
           opacity: 0.4;
         }
+
+        #supplier {
+          padding: 5rem 1.5rem;
+        }
+
+        .matrix.supplier1,
+        .matrix.supplier2 {
+          opacity: 0.3;
+        }
       }
 
       @media (max-width: 768px) {
@@ -586,6 +603,15 @@
         #services .h-72 {
           height: 18rem;
         }
+
+        #supplier {
+          padding: 4rem 1rem;
+        }
+
+        .matrix.supplier1,
+        .matrix.supplier2 {
+          display: none;
+        }
       }
 
       @keyframes spin {
@@ -676,6 +702,11 @@
               <li>
                 <a href="#map" class="hover:underline text-white text-base"
                   >Standorte</a
+                >
+              </li>
+              <li>
+                <a href="#supplier" class="hover:underline text-white text-base"
+                  >Lieferant werden</a
                 >
               </li>
               <li>
@@ -820,7 +851,9 @@
             flexibel, transparent und immer mit dem Ziel, Ihren Logistikbedarf
             zuverlässig zu erfüllen.
           </p>
-          <div class="flex flex-col sm:flex-row justify-between items-center gap-12 mt-24">
+          <div
+            class="flex flex-col sm:flex-row justify-between items-center gap-12 mt-24"
+          >
             <div class="text-center relative">
               <div class="stat-number">
                 <div class="text-6xl font-bold relative z-10">16+</div>
@@ -1127,6 +1160,220 @@
         <div class="matrix map1"></div>
         <div class="matrix map2"></div>
       </section>
+
+      <section
+        id="supplier"
+        class="bg-white py-24 px-20 relative overflow-hidden"
+        aria-labelledby="supplier-heading"
+      >
+        <div class="max-w-6xl mx-auto relative" style="z-index: 2">
+          <!-- Header -->
+          <div class="text-center mb-16">
+            <h2
+              id="supplier-heading"
+              class="service-header text-4xl font-bold mb-4 relative inline-block"
+            >
+              Lieferant werden
+              <span
+                class="service-header-underline block w-16 h-1 absolute left-1/2 transform -translate-x-1/2 -bottom-2"
+              ></span>
+            </h2>
+            <p class="max-w-2xl mx-auto text-lg leading-8 text-slate-600 mt-8">
+              Wir sind stets auf der Suche nach zuverlässigen,
+              qualitätsbewussten Lieferanten. Werden Sie Teil unseres Netzwerks
+              und beliefern Sie uns mit hochwertigen EPAL-Europaletten.
+            </p>
+          </div>
+
+          <!-- Quality requirements grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <!-- Left column: what we require -->
+            <div class="bg-[#EFF5F9] rounded-2xl p-8">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="bg-[#0C2556] rounded-full p-3 flex-shrink-0">
+                  <i class="fas fa-certificate text-white text-lg"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-[#0C2556]">
+                  EPAL-Zertifizierung &amp; EU-Normen
+                </h3>
+              </div>
+              <ul class="space-y-3 text-slate-700 text-base">
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Gültige EPAL-Lizenz und IPPC-Kennzeichnung (Wärmebehandlung
+                    HT gemäß ISPM 15)</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Übereinstimmung mit EN&nbsp;13698-1 (Maße
+                    800&nbsp;×&nbsp;1200&nbsp;mm, Toleranzen eingehalten)</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Einhaltung der EU-Holzhandelsverordnung (EUTR / EU
+                    995/2010) — lückenlose Rückverfolgbarkeit des Holzes</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Tragfähigkeit: mind. 1.500&nbsp;kg statisch, 1.000&nbsp;kg
+                    dynamisch, 750&nbsp;kg auf einem Regal</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Nachhaltiges Holz aus zertifizierter Forstwirtschaft (FSC®
+                    oder PEFC™ bevorzugt)</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <!-- Right column: quality standards -->
+            <div class="bg-[#EFF5F9] rounded-2xl p-8">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="bg-[#0C2556] rounded-full p-3 flex-shrink-0">
+                  <i class="fas fa-shield-halved text-white text-lg"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-[#0C2556]">
+                  Unsere Qualitätsanforderungen
+                </h3>
+              </div>
+              <ul class="space-y-3 text-slate-700 text-base">
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Nur neue oder sorgfältig reparierte Paletten — keine
+                    minderwertigen Reparaturen mit nicht zertifiziertem
+                    Material</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Saubere, trockene und schimmelfreie Ware — maximale
+                    Holzfeuchtigkeit 22&nbsp;%</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Klare Sortierung nach Qualitätsklassen (A, B, C) und
+                    transparente Dokumentation je Lieferung</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Zuverlässige Lieferfähigkeit, feste Mengen und Einhaltung
+                    vereinbarter Liefertermine</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-check text-[#0C2556] mt-1 flex-shrink-0"></i>
+                  <span
+                    >Gültige Unternehmensunterlagen: Handelsregistereintrag,
+                    Umsatzsteuer-ID und Exportgenehmigungen</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Process steps -->
+          <div class="mb-16">
+            <h3 class="text-center text-[#0C2556] text-2xl font-semibold mb-10">
+              So werden Sie unser Lieferant
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div class="text-center">
+                <div
+                  class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+                >
+                  1
+                </div>
+                <h4 class="font-semibold text-[#0C2556] mb-2">
+                  Kontaktaufnahme
+                </h4>
+                <p class="text-slate-600 text-sm leading-6">
+                  Senden Sie uns eine kurze Anfrage mit Informationen zu Ihrem
+                  Unternehmen und Ihren Kapazitäten.
+                </p>
+              </div>
+              <div class="text-center">
+                <div
+                  class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+                >
+                  2
+                </div>
+                <h4 class="font-semibold text-[#0C2556] mb-2">
+                  Prüfung &amp; Zertifizierung
+                </h4>
+                <p class="text-slate-600 text-sm leading-6">
+                  Wir prüfen Ihre EPAL-Zertifikate, Produktionsunterlagen und
+                  Qualitätsnachweise sorgfältig.
+                </p>
+              </div>
+              <div class="text-center">
+                <div
+                  class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+                >
+                  3
+                </div>
+                <h4 class="font-semibold text-[#0C2556] mb-2">Bemusterung</h4>
+                <p class="text-slate-600 text-sm leading-6">
+                  Nach positiver Prüfung fordern wir eine Musterlieferung an und
+                  bewerten die Palettenqualität vor Ort.
+                </p>
+              </div>
+              <div class="text-center">
+                <div
+                  class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+                >
+                  4
+                </div>
+                <h4 class="font-semibold text-[#0C2556] mb-2">Partnerschaft</h4>
+                <p class="text-slate-600 text-sm leading-6">
+                  Bei bestandener Qualitätsprüfung schließen wir einen
+                  langfristigen Liefervertrag mit fairen Konditionen.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA banner -->
+          <div
+            class="rounded-2xl bg-[#0C2556] p-10 flex flex-col md:flex-row items-center justify-between gap-6"
+          >
+            <div class="text-white">
+              <p class="text-xl font-semibold mb-2">
+                Bereit, unser Lieferant zu werden?
+              </p>
+              <p class="text-white/80 text-base leading-7">
+                Kontaktieren Sie uns noch heute — wir freuen uns auf eine
+                langfristige, vertrauensvolle Zusammenarbeit.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="openContactModal()"
+              class="flex-shrink-0 inline-flex items-center gap-2 bg-white text-[#0C2556] font-semibold px-7 py-4 rounded hover:bg-[#EFF5F9] transition-colors cursor-pointer"
+            >
+              Jetzt Kontakt aufnehmen <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="matrix supplier1"></div>
+        <div class="matrix supplier2"></div>
+      </section>
     </main>
 
     <footer class="footer text-white px-20 pt-8 pb-4">
@@ -1206,6 +1453,9 @@
               </li>
               <li>
                 <a href="#map" class="hover:underline">Standorte</a>
+              </li>
+              <li>
+                <a href="#supplier" class="hover:underline">Lieferant werden</a>
               </li>
             </ul>
           </nav>
