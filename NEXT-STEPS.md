@@ -17,7 +17,7 @@ The site is fast and technically sound (Lighthouse on the live site: performance
 | 1 | Impressum + privacy page | Required by law; the main real risk today |
 | 2 | Working contact email + phone | The address shown on the site cannot receive mail |
 | 3 | Two switches: force HTTPS, turn off the old GitHub copy | 5 minutes, removes an insecure and a duplicate version |
-| 4 | Save the work in git | Everything since October exists only on one computer |
+| ✅ | Save the work in git | Done 7 Dec 2026: pushed to GitHub |
 | 5 | Accessibility fixes | About half a day, helps real visitors |
 | 6 | Search setup and local presence | Without it Google has little to go on |
 
@@ -149,7 +149,7 @@ If you want visitor statistics later, use Cloudflare Web Analytics: it works wit
 |---|---|---|
 | **Always Use HTTPS** → On | Cloudflare → domain → SSL/TLS → Edge Certificates | `http://holz-paletten-tara.de` still shows the site unencrypted (checked today) |
 | **Turn off the old GitHub Pages site** | GitHub → repository → Settings → Pages | The old copy is still online and tells Google its real address is a domain that doesn't exist |
-| **Commit and push the project** | I can do it when you say so | 81 changed files since October are only on this computer |
+| ✅ **Commit and push the project** | Done 7 Dec 2026 | Everything is on GitHub (`main`) |
 
 ---
 
@@ -310,7 +310,7 @@ Also still pointing at the old setup: `npm run deploy` publishes to GitHub Pages
 ## Suggested order
 
 **Batch 1 — I can do now, no client needed (about 1 day):**
-accessibility fixes (5.2) · video on phones, caching, 404, icons (7) · menu order and labels (6.6) · honeypot (8) · title lengths and the Polish error (6.2) · commit and push · switch the deploy command to Cloudflare.
+accessibility fixes (5.2) · video on phones, caching, 404, icons (7) · menu order and labels (6.6) · honeypot (8) · title lengths and the Polish error (6.2) · switch the deploy command to Cloudflare.
 You: the two switches in section 4, and a Safari video test.
 
 **Batch 2 — needs the client's facts (2–3 hours after I have them):**

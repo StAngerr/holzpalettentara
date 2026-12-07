@@ -20,7 +20,7 @@ accessibility, search, speed, form, ownership, client checklist). New facts meas
 - [ ] Form enquiries go browser → EmailJS (US servers) → a private Gmail inbox; switch the recipient to the
   IONOS mailbox and accept EmailJS's DPA. No privacy notice at the form.
 - [ ] The Cloudflare account hosting the site and DNS is the developer's personal account; agree ownership/access.
-- [ ] Nothing since commit `6289d3a` is committed (81 changed paths).
+- [x] Nothing since commit `6289d3a` is committed (81 changed paths). → Committed and pushed to `main` 2026-12-07.
 - No cookies are set (also none by Cloudflare) and there is no third-party request on page view: no banner needed.
 - Live Lighthouse: performance 92–99 mobile / 100 desktop, accessibility 88, best practices 100, SEO 100.
 
@@ -116,7 +116,7 @@ Recommendations from a fresh source/build review and local DE/FR desktop/mobile/
 
 ## High — affects the live site
 
-- [ ] **Point GitHub Pages at the `gh-pages` branch.** Settings → Pages is set to *Deploy from a branch:
+- [x] *(Done: Pages source is `gh-pages` / (root), checked 2026-12-07.)* **Point GitHub Pages at the `gh-pages` branch.** Settings → Pages is set to *Deploy from a branch:
   `main` / (root)*, so https://stangerr.github.io/holzpalettentara/ serves the **legacy root `index.html`**
   (DE/EN only). `npm run deploy` publishes the real 4-language build to `gh-pages`, which nothing serves.
   Switch to `gh-pages` / (root).
