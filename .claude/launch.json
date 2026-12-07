@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["packages/prod-server/bin/prod-server.js", "serve", "dist", "--port", "4173"],
+      "port": 4173
+    },
+    {
+      "name": "dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["packages/site-kit/bin/site-kit.js", "dev", "--port", "4180"],
+      "port": 4180
+    }
+  ]
+}

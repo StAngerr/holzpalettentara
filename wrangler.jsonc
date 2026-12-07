@@ -1,0 +1,22 @@
+// Cloudflare Workers deploy config: publishes the pre-built dist/ folder as static assets.
+// Build locally with `npm run build` (dist/ is committed), then `npx wrangler deploy`
+// (or let Cloudflare's GitHub integration run it on every push).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "holzpalettentara",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    // /en → /en/ and /en/ → en/index.html, same as our build and prod-server
+    "html_handling": "auto-trailing-slash"
+  },
+  // Custom domains: Cloudflare creates the DNS records and HTTPS certificates itself.
+  // Needs the zone holz-paletten-tara.de to be ACTIVE in this Cloudflare account
+  // (name servers switched at IONOS) — deploying before that fails at this step.
+  "routes": [
+    { "pattern": "holz-paletten-tara.de", "custom_domain": true },
+    { "pattern": "www.holz-paletten-tara.de", "custom_domain": true }
+  ],
+  // With routes defined, workers.dev would default to off; keep the test address.
+  "workers_dev": true
+}

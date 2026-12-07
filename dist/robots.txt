@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://holz-paletten-tara.de/sitemap.xml

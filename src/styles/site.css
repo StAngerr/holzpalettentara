@@ -1,0 +1,622 @@
+/* ── Decorative grid squares (.matrix) ───────────────────────────────── */
+:root {
+  --grid-block-color: rgba(12, 37, 86, 0.03);
+  --primary-color: #0c2556;
+}
+.matrix {
+  position: absolute;
+  width: 275px;
+  height: 275px;
+  background-color: rgba(12, 37, 86, 0.03);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      #fff 0,
+      #fff 40px,
+      transparent 40px,
+      transparent 55px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #fff 0,
+      #fff 40px,
+      transparent 40px,
+      transparent 55px
+    );
+  background-size: 275px 275px;
+  z-index: 0;
+}
+
+.matrix.map1 {
+  top: 140px;
+  left: 90px;
+}
+
+.matrix.map2 {
+  bottom: 90px;
+  right: 90px;
+}
+.matrix.services1,
+.matrix.services2 {
+  background-color: #0c255608;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      #eff5f9 0,
+      #eff5f9 40px,
+      transparent 40px,
+      transparent 55px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #eff5f9 0,
+      #eff5f9 40px,
+      transparent 40px,
+      transparent 55px
+    );
+}
+
+.matrix.services1 {
+  top: 140px;
+  right: 140px;
+}
+.matrix.services2 {
+  bottom: 56px;
+  left: 78px;
+}
+.matrix.supplier1 {
+  top: 80px;
+  right: 60px;
+}
+.matrix.supplier2 {
+  bottom: 60px;
+  left: 60px;
+}
+
+/* ── Layout & components ─────────────────────────────────────────────── */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+/* "hidden" makes <body> a scroll container, which disables
+   position: sticky (mobile header, about portrait). "clip" doesn't. */
+@supports (overflow: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Work Sans", sans-serif;
+}
+main section[id] {
+  scroll-margin-top: 96px;
+}
+#contact-details {
+  scroll-margin-top: 96px;
+}
+* {
+  font-family: "Work Sans", sans-serif;
+  z-index: 1;
+}
+.dropdown-enter {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+.dropdown-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.dropdown-leave {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+.dropdown-leave-active {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+header {
+  position: fixed !important;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.footer {
+  background-color: var(--primary-color);
+}
+.sticky-header {
+  background-color: var(--primary-color);
+}
+
+.map-description {
+  background-color: var(--primary-color);
+  color: #fff;
+  z-index: 3;
+  max-width: 360px;
+  width: 100%;
+  box-shadow: 0 20px 45px rgba(12, 37, 86, 0.25);
+}
+
+.map-layout {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 6.5rem 4rem;
+  display: grid;
+  grid-template-columns: minmax(300px, 360px) minmax(0, 1fr);
+  align-items: center;
+  gap: 3.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+.map-visual {
+  border: 1px solid #d8e0ea;
+  border-radius: 18px;
+  background: #f8fafc;
+  padding: 1rem;
+  box-shadow: 0 18px 36px rgba(12, 37, 86, 0.1);
+}
+.service-header {
+  color: #0c2556;
+}
+
+.service-header-underline {
+  background-color: #0c2556;
+}
+#hero {
+  height: 750px;
+}
+
+#about {
+  color: #0c2556;
+}
+
+.about-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+  gap: 4.5rem;
+  align-items: start;
+}
+
+.about-aside {
+  position: sticky;
+  top: 7rem;
+}
+
+.about-portrait {
+  margin: 0;
+  max-width: 320px;
+}
+
+.about-portrait-frame {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.matrix.about-portrait-matrix {
+  width: 220px;
+  height: 220px;
+  top: -32px;
+  left: -32px;
+}
+
+.about-portrait-img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #fff;
+  box-shadow: 0 18px 36px rgba(12, 37, 86, 0.18);
+}
+
+.about-portrait-caption {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(12, 37, 86, 0.65);
+}
+
+.about-body p {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+
+.about-body p.about-lead {
+  font-size: 1.375rem;
+  line-height: 1.6;
+  margin-bottom: 1.75rem;
+}
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 2.5rem;
+}
+
+.about-closing {
+  max-width: 48rem;
+  margin: 4rem auto 0;
+  text-align: center;
+}
+
+.about-closing-line {
+  display: block;
+  width: 4rem;
+  height: 4px;
+  margin: 0 auto 2rem;
+  background-color: #0c2556;
+}
+
+.about-closing p {
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+#services {
+  background-color: #eff5f9;
+}
+
+select#languageDropdown {
+  background: transparent;
+  color: white;
+  border: none;
+  padding-right: 2rem;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+select#languageDropdown option {
+  color: black;
+}
+
+select#languageDropdown:focus {
+  outline: none;
+}
+
+/* Inline SVG icons from site-kit's icon() helper: sized like the text around them */
+.icon {
+  display: inline-block;
+  height: 1em;
+  width: auto;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+
+.map-object {
+  width: 100%;
+  max-width: 760px;
+  height: clamp(320px, 38vw, 520px);
+  display: block;
+  border: none;
+}
+
+@media (max-width: 1024px) {
+  header {
+    position: sticky !important;
+    top: 0;
+    z-index: 60;
+    background-color: var(--primary-color);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 0.85rem 1rem;
+  }
+
+  header > div {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+  }
+
+  header > div > div:first-child,
+  header > div > div:nth-child(2) {
+    width: 100%;
+  }
+
+  header > div > div:first-child {
+    display: flex;
+    align-items: center;
+  }
+
+  header > div > div:first-child span {
+    font-size: 1.35rem;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  header > div > div:nth-child(2) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  header nav {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+  }
+
+  header nav ul {
+    gap: 1rem;
+    white-space: nowrap;
+  }
+
+  #hero {
+    height: auto;
+    min-height: 680px;
+  }
+
+  #hero > div:last-child {
+    left: 8%;
+    right: 8%;
+    max-width: none;
+  }
+
+  #hero h1 {
+    font-size: clamp(2.75rem, 8vw, 4.25rem);
+    line-height: 1.08;
+  }
+
+  #hero button {
+    margin-top: 2rem;
+  }
+
+  #about {
+    padding: 5rem 2rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-aside {
+    position: static;
+  }
+
+  .about-portrait {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  #about h2 {
+    font-size: clamp(2.5rem, 8vw, 3.5rem);
+    line-height: 1.08;
+  }
+
+  #services {
+    padding: 5rem 1.5rem;
+  }
+
+  #services .grid.grid-cols-2 {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  #services .w-96 {
+    width: min(100%, 520px);
+  }
+
+  .map-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 4rem 1.5rem;
+  }
+
+  .map-description {
+    max-width: none;
+  }
+
+  .matrix.map1,
+  .matrix.map2 {
+    opacity: 0.4;
+  }
+
+  #supplier {
+    padding: 5rem 1.5rem;
+  }
+
+  .matrix.supplier1,
+  .matrix.supplier2 {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  #contact-details {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #contact-details button {
+    width: 100%;
+    justify-content: center;
+    white-space: normal;
+    text-align: center;
+  }
+
+  header {
+    padding: 0.75rem 0.85rem;
+  }
+
+  header > div > div:first-child {
+    gap: 0.5rem;
+  }
+
+  header > div > div:first-child span {
+    font-size: 1.05rem;
+  }
+
+  header > div > div:nth-child(2) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+
+  header nav {
+    width: 100%;
+  }
+
+  header > div > div:nth-child(2) > div {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  header nav ul {
+    gap: 0.75rem;
+  }
+
+  header nav a {
+    font-size: 0.9rem;
+  }
+
+  #hero {
+    min-height: 620px;
+  }
+
+  #hero > div:first-child {
+    width: 44%;
+  }
+
+  #hero > div:nth-child(2) {
+    width: 56%;
+  }
+
+  #hero > div:last-child {
+    left: 1.25rem;
+    right: 1.25rem;
+  }
+
+  #hero button {
+    padding: 0.8rem 1.15rem;
+    font-size: 0.95rem;
+  }
+
+  #about {
+    padding: 3.75rem 1.25rem;
+  }
+
+  .about-portrait {
+    max-width: 240px;
+  }
+
+  .matrix.about-portrait-matrix {
+    width: 165px;
+    height: 165px;
+    top: -22px;
+    left: -22px;
+  }
+
+  .about-body p.about-lead {
+    font-size: 1.2rem;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+
+  .about-closing {
+    margin-top: 3rem;
+  }
+
+  .about-closing p {
+    font-size: 1.1rem;
+  }
+
+  #services {
+    padding: 4rem 1rem;
+  }
+
+  #services .w-96 {
+    width: 100%;
+  }
+
+  #services .h-72 {
+    height: 18rem;
+  }
+
+  #supplier {
+    padding: 4rem 1rem;
+  }
+
+  .matrix.supplier1,
+  .matrix.supplier2 {
+    display: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.contact-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+#contactModal .modal-panel {
+  animation: fadeIn 0.2s ease-out;
+}
+#contactModal {
+  z-index: 9999 !important;
+}
+#contactModal.closing .modal-panel {
+  animation: fadeOut 0.15s ease-in forwards;
+}

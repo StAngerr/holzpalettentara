@@ -1,0 +1,87 @@
+<footer class="footer text-white px-20 pt-8 pb-4">
+  <div class="border-b border-white/30 pb-8">
+    <div class="flex items-center justify-end mb-8">
+      <object
+        data="{{ asset('logo.svg') }}"
+        type="image/svg+xml"
+        class="h-8 w-8"
+        aria-label="{{ site.name }} Logo"
+      ></object>
+      <span class="ml-4 text-2xl font-bold">{{ site.name }}</span>
+    </div>
+
+    <div class="max-w-6xl mx-auto w-full">
+      <section
+        id="contact-details"
+        aria-labelledby="footer-contact-heading"
+        class="text-left border border-white/25 rounded-2xl p-6 sm:p-8 bg-white/5 backdrop-blur-sm w-full"
+      >
+        <h2
+          id="footer-contact-heading"
+          class="text-3xl font-semibold mb-3 flex items-center gap-3"
+        >
+          {{ icon("compass", "text-white/70 text-2xl") }}
+          <span>{{ footer.contactHeading }}</span>
+        </h2>
+        <p class="text-white/85 leading-7 mb-6">
+          {{ footer.contactSubtext }}
+        </p>
+        <address class="not-italic text-white/90 leading-7 mb-6 space-y-2">
+          <p class="font-semibold text-white text-xl">
+            {{ site.name }}
+          </p>
+          <p class="flex items-start gap-3">
+            {{ icon("location-dot", "mt-1 text-white/70") }}
+            <span
+              >{{ site.address.street }}<br />{{ (site.address.postalCode + " " + site.address.locality) | nowrap }}, {{ site.address.countryName }}</span
+            >
+          </p>
+          <p class="flex items-start gap-3">
+            {{ icon("envelope", "mt-1 text-white/70") }}
+            <span>
+              {{ footer.emailLabel }}:
+              <a
+                href="mailto:{{ site.email }}"
+                class="underline hover:text-white"
+                >{{ site.email }}</a
+              >
+            </span>
+          </p>
+        </address>
+        <p class="text-white/90 mb-4">{{ footer.formPrompt }}</p>
+        <button
+          data-contact-open
+          class="inline-flex items-center gap-2 border border-white px-6 py-3 text-base rounded-lg hover:bg-white hover:text-[#0C2556] transition-colors cursor-pointer"
+        >
+          {{ footer.formBtn }} {{ icon("arrow-right") }}
+        </button>
+      </section>
+    </div>
+
+    <div class="flex justify-center items-center pt-10">
+      <nav aria-label="{{ footer.navAriaLabel }}" class="flex space-x-8">
+        <ul
+          class="flex flex-wrap justify-center gap-x-8 gap-y-3 items-center text-white/70"
+        >
+          <li>
+            <a href="#about" class="hover:underline">{{ nav.about }}</a>
+          </li>
+          <li>
+            <a href="#services" class="hover:underline">{{ nav.services }}</a>
+          </li>
+          <li>
+            <a href="#partners" class="hover:underline">{{ nav.partners }}</a>
+          </li>
+          <li><a href="#map" class="hover:underline">{{ nav.map }}</a></li>
+          <li>
+            <a href="#supplier" class="hover:underline">{{ nav.supplier }}</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="pt-4 text-center text-sm text-white/70">
+    <p>&copy; {{ build.year }} {{ site.name }}. {{ footer.copyright }}</p>
+  </div>
+</footer>

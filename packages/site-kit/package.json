@@ -1,0 +1,41 @@
+{
+  "name": "site-kit",
+  "version": "0.1.0",
+  "description": "Reusable build pipeline for multilingual static sites: Nunjucks pages, Tailwind/Lightning CSS, esbuild, image/SVG/video optimisation with hashed file names.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "site-kit": "./bin/site-kit.js"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "browserslist": "^4.29.3",
+    "browserslist-to-esbuild": "^2.1.1",
+    "chokidar": "^5.0.0",
+    "esbuild": "^0.28.2",
+    "ffmpeg-static": "^5.3.0",
+    "html-minifier-terser": "^7.2.0",
+    "lightningcss": "^1.33.0",
+    "nunjucks": "^3.2.4",
+    "postcss": "^8.5.30",
+    "sharp": "^0.35.5",
+    "svgo": "^4.1.0",
+    "tailwindcss": "^4.3.3",
+    "tinyglobby": "^0.2.17"
+  },
+  "devDependencies": {
+    "@types/html-minifier-terser": "^7.0.2",
+    "@types/node": "^22.18.0",
+    "@types/nunjucks": "^3.2.6",
+    "typescript": "^6.0.3"
+  }
+}

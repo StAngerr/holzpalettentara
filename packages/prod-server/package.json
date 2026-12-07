@@ -1,0 +1,28 @@
+{
+  "name": "prod-server",
+  "version": "0.1.0",
+  "description": "Production-like local static host: brotli/gzip, immutable caching for hashed files, ETag/304, HTTP/2 over TLS, host presets, latency simulation and a Lighthouse runner.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "prod-server": "./bin/prod-server.js"
+  },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "chrome-launcher": "^1.2.2",
+    "lighthouse": "^13.5.0",
+    "selfsigned": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "^6.0.3"
+  }
+}

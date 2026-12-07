@@ -1,0 +1,33 @@
+{#- Site layout: everything shared by all pages of this site. Pages extend it and fill `main`. -#}
+{% extends "site-kit/document.njk" %}
+
+{% block head %}
+<link rel="preload" href="{{ asset('fonts/work-sans-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="{{ asset('fonts/work-sans-latin-700-normal.woff2') }}" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="{{ asset('main.css') }}" />
+<script src="{{ asset('main.js') }}" defer></script>
+{% endblock %}
+
+{% block bodyAttributes %} class="m-0 p-0 bg-white"{% endblock %}
+
+{% block body %}
+{% include "partials/header.njk" %}
+<main>
+{% block main %}{% endblock %}
+</main>
+{% include "partials/footer.njk" %}
+{% include "partials/contact-modal.njk" %}
+
+{#- Data for src/scripts/main.js (translated UI strings + EmailJS IDs). -#}
+<script type="application/json" id="site-data">{{ {
+  "emailjs": site.emailjs,
+  "t": {
+    "rateLimitStatus": js.rateLimitStatus,
+    "sending": js.sending,
+    "successMsg": js.successMsg,
+    "errorMsg": js.errorMsg,
+    "typePrivate": modal.typePrivate,
+    "typeCompany": modal.typeCompany
+  }
+} | json }}</script>
+{% endblock %}

@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "title": "Palettes en bois et europalettes – Fournisseur de palettes Allemagne | TARA",
+    "description": "Holz, Paletten & TARA – votre fournisseur de palettes en Allemagne de l'Ouest. Europalettes, palettes perdues et palettes réutilisables d'Europe de l'Est. Livraison rapide, prix équitables.",
+    "keywords": "palettes en bois, europalettes, négoce de palettes, fournisseur de palettes Allemagne, palettes en gros Europe, palettes perdues, palettes réutilisables, palettes EPAL",
+    "ogTitle": "Palettes en bois et europalettes – Fournisseur de palettes Allemagne | TARA",
+    "ogDescription": "Europalettes, palettes perdues et palettes réutilisables d'Europe de l'Est. Livraison rapide et prix équitables par Holz, Paletten & TARA."
+  },
+  "schema": {
+    "orgDescription": "Négoce de palettes en Allemagne de l'Ouest – europalettes, palettes perdues et palettes réutilisables d'Europe de l'Est.",
+    "addressRegion": "Hesse",
+    "webPageName": "Palettes en bois et europalettes – Fournisseur de palettes Allemagne | TARA",
+    "webPageDescription": "Holz, Paletten & TARA – votre fournisseur de palettes en Allemagne de l'Ouest. Europalettes, palettes perdues et palettes réutilisables d'Europe de l'Est."
+  },
+  "nav": {
+    "ariaLabel": "Navigation principale",
+    "about": "À propos",
+    "services": "Services",
+    "partners": "Partenaires",
+    "map": "Localisations",
+    "supplier": "Devenir fournisseur",
+    "contact": "Contact"
+  },
+  "hero": {
+    "heading": "Des palettes en bois sur lesquelles vous pouvez compter",
+    "cta": "Contactez-nous"
+  },
+  "about": {
+    "heading": "À propos de notre entreprise",
+    "p1": "Notre entreprise repose sur une longue expérience, une solide connaissance du secteur et la conviction que de bonnes relations d’affaires se fondent sur la confiance, la fiabilité et une collaboration personnelle.",
+    "p2": "Après une vingtaine d’années d’expérience professionnelle en tant que salarié dans le secteur des palettes, j’ai décidé de suivre ma propre voie et de créer ma propre entreprise. Depuis une dizaine d’années, je me consacre avec un grand engagement à l’achat et à la vente de palettes ainsi qu’au développement de partenariats durables avec nos clients et fournisseurs.",
+    "p3": "Basés à Höchst im Odenwald, au cœur du sud de la Hesse, nous accompagnons des clients de différents secteurs et proposons des solutions sur mesure dans le négoce de palettes, l’assurance qualité et les chaînes d’approvisionnement internationales. Nos partenaires profitent non seulement de notre longue expérience, mais aussi d’un réseau de fournisseurs et de partenaires fiables, constitué au fil des années, notamment en Europe de l’Est.",
+    "p4": "Nous accompagnons nos clients tout au long du processus – de la rédaction du contrat à la logistique de transport, en passant par l’organisation de la livraison, la fourniture des documents nécessaires et le dédouanement. Nous attachons une grande importance à un déroulement fluide, à une qualité constante et au respect des délais de livraison.",
+    "p5": "Ce qui nous distingue, c’est une collaboration personnelle. Nous privilégions les relations durables plutôt que les affaires à court terme. Une communication honnête, des prix équitables et des échanges ouverts constituent pour nous la base d’un partenariat réussi. Nos solutions s’adaptent aux besoins spécifiques de chaque client – avec flexibilité, fiabilité et un regard attentif sur la qualité et la rentabilité.",
+    "listHeading": "Ce que vous pouvez attendre de nous",
+    "li1": "Une trentaine d’années d’expérience dans le secteur et une expertise approfondie",
+    "li2": "Un réseau solide de fournisseurs et de partenaires fiables",
+    "li3": "Des solutions individuelles et flexibles pour différents secteurs",
+    "li4": "Des normes de qualité élevées et des livraisons fiables",
+    "li5": "Des prix justes et transparents et un traitement rigoureux des commandes",
+    "li6": "Un suivi personnalisé et des relations commerciales durables",
+    "li7": "Un approvisionnement responsable et une démarche durable",
+    "closing": "Nous ne nous considérons pas seulement comme un fournisseur, mais comme un partenaire durable à vos côtés. Notre objectif est d’accompagner nos clients de manière personnelle, fiable et compétente – avec une expérience sur laquelle vous pouvez compter et une collaboration qui va au-delà de simples transactions.",
+    "imgAlt": "Propriétaire de Holz, Paletten & TARA – votre interlocuteur pour le négoce de palettes en bois dans l’Odenwald",
+    "imgCaption": "Propriétaire et fondateur"
+  },
+  "services": {
+    "heading": "Nos services",
+    "logistics": {
+      "imgAlt": "Camion avec europalettes EPAL sur l'autoroute – livraison de palettes et logistique",
+      "title": "Logistique",
+      "li1": "Livraison rapide",
+      "li2": "Transport fiable",
+      "li3": "Planification précise",
+      "li4": "Couverture européenne"
+    },
+    "retail": {
+      "imgAlt": "Entrepôt de palettes avec palettes perdues et réutilisables",
+      "title": "Commerce de détail",
+      "li1": "Quantités flexibles",
+      "li2": "Prix équitables",
+      "li3": "Disponible immédiatement",
+      "li4": "Orienté client"
+    },
+    "distribution": {
+      "imgAlt": "Livraison de palettes et logistique pour le commerce de gros",
+      "title": "Distribution",
+      "li1": "Processus efficaces",
+      "li2": "Service personnalisé",
+      "li3": "Contact direct"
+    },
+    "warehouse": {
+      "imgAlt": "Entrepôt pour palettes en bois et europalettes",
+      "title": "Entreposage",
+      "li1": "Grandes capacités",
+      "li2": "Stockage sécurisé",
+      "li3": "Rotation rapide",
+      "li4": "Disponibilité permanente"
+    }
+  },
+  "partners": {
+    "heading": "Nos partenaires",
+    "p1": "Nous travaillons aussi bien avec de grandes entreprises qu'avec des PME. Nous adoptons une approche individuelle pour chaque client et restons délibérément flexibles en matière de planification, de quantités et de créneaux de livraison.",
+    "p2": "Notre équipe s'adapte rapidement aux exigences spécifiques et fournit un service de haute qualité et ponctuel dans le négoce de palettes.",
+    "tag1": "Industrie",
+    "tag2": "Logistique",
+    "tag3": "Alimentation",
+    "tag4": "Commerce",
+    "tag5": "Production",
+    "card1": {
+      "name": "Partenaire logistique",
+      "alt": "Partenaire du secteur logistique dans le négoce de palettes"
+    },
+    "card2": {
+      "name": "Commerce de gros",
+      "alt": "Partenaire du secteur du commerce de gros pour les palettes en bois"
+    },
+    "card3": {
+      "name": "Industrie",
+      "alt": "Partenaire du secteur industriel pour les europalettes"
+    },
+    "card4": {
+      "name": "Commerce de détail",
+      "alt": "Partenaire du secteur de la vente au détail pour les palettes réutilisables"
+    },
+    "card5": {
+      "name": "Alimentation",
+      "alt": "Partenaire du secteur alimentaire ayant besoin de palettes en bois"
+    },
+    "cta": "Devenir partenaire"
+  },
+  "map": {
+    "heading": "Service international en Europe",
+    "description": "Nous proposons nos services dans différents pays européens, notamment en Allemagne, en France, en Belgique, au Luxembourg, en Suisse, en Pologne, en Ukraine et en Biélorussie.",
+    "svgAriaLabel": "Carte de l'Europe – négoce international de palettes et livraison de palettes en bois dans toute l'Europe"
+  },
+  "supplier": {
+    "heading": "Devenir fournisseur",
+    "intro": "Nous sommes constamment à la recherche de fournisseurs fiables et soucieux de la qualité. Rejoignez notre réseau et approvisionnez-nous en europalettes EPAL de haute qualité.",
+    "certCard": {
+      "heading": "Certification EPAL et normes UE",
+      "li1": "Licence EPAL valide et marquage IPPC (traitement thermique HT selon ISPM 15)",
+      "li2": "Conformité avec EN\u00a013698-1 (dimensions 800\u00a0×\u00a01200\u00a0mm, tolérances respectées)",
+      "li3": "Conformité au règlement UE sur le bois (EUTR / UE 995/2010) — traçabilité complète du bois",
+      "li4": "Capacité de charge : min. 1\u00a0500\u00a0kg statique, 1\u00a0000\u00a0kg dynamique, 750\u00a0kg en rayonnage",
+      "li5": "Bois durable issu de la sylviculture certifiée (FSC® ou PEFC™ de préférence)"
+    },
+    "qualityCard": {
+      "heading": "Nos exigences de qualité",
+      "li1": "Palettes neuves ou soigneusement réparées uniquement — aucune réparation de mauvaise qualité avec des matériaux non certifiés",
+      "li2": "Marchandise propre, sèche et sans moisissures — taux d'humidité du bois maximum 22\u00a0%",
+      "li3": "Tri clair par classe de qualité (A, B, C) et documentation transparente par livraison",
+      "li4": "Capacité de livraison fiable, quantités fixes et respect des dates de livraison convenues",
+      "li5": "Documents d'entreprise valides : extrait du registre du commerce, numéro de TVA et licences d'exportation"
+    },
+    "stepsHeading": "Comment devenir notre fournisseur",
+    "step1": {
+      "title": "Prise de contact",
+      "desc": "Envoyez-nous une brève demande avec des informations sur votre entreprise et vos capacités."
+    },
+    "step2": {
+      "title": "Vérification et certification",
+      "desc": "Nous examinons attentivement vos certificats EPAL, vos documents de production et vos dossiers qualité."
+    },
+    "step3": {
+      "title": "Livraison d'échantillons",
+      "desc": "Après un examen positif, nous demandons une livraison d'échantillons et évaluons la qualité des palettes sur place."
+    },
+    "step4": {
+      "title": "Partenariat",
+      "desc": "Une fois le contrôle qualité réussi, nous concluons un contrat de fourniture à long terme à des conditions équitables."
+    },
+    "ctaHeading": "Prêt à devenir notre fournisseur ?",
+    "ctaSubtext": "Contactez-nous dès aujourd'hui — nous nous réjouissons d'une collaboration à long terme basée sur la confiance.",
+    "ctaBtn": "Contactez-nous maintenant"
+  },
+  "footer": {
+    "contactHeading": "Coordonnées",
+    "contactSubtext": "Vous pouvez nous joindre directement par e-mail ou rapidement via notre formulaire de contact.",
+    "emailLabel": "E-mail",
+    "formPrompt": "Ou en remplissant notre formulaire :",
+    "formBtn": "Ouvrir le formulaire de contact",
+    "navAriaLabel": "Navigation du pied de page",
+    "copyright": "Tous droits réservés."
+  },
+  "modal": {
+    "heading": "Contactez-nous",
+    "closeLabel": "Fermer la boîte de dialogue",
+    "typePrivate": "Particulier",
+    "typeCompany": "Entreprise",
+    "firstName": "Prénom",
+    "lastName": "Nom de famille",
+    "companyName": "Nom de l'entreprise",
+    "companyWebsite": "Site web",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "message": "Votre message",
+    "submit": "Envoyer le message"
+  },
+  "js": {
+    "rateLimitStatus": "Vous avez déjà envoyé plusieurs demandes. Pour toute autre demande, veuillez nous écrire directement par e-mail\u00a0:",
+    "sending": "Envoi en cours...",
+    "successMsg": "Message envoyé avec succès !",
+    "errorMsg": "Malheureusement, votre message n’a pas pu être envoyé. Vos saisies ont été conservées – veuillez nous écrire directement par e-mail\u00a0:"
+  }
+}

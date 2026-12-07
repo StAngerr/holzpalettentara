@@ -1,0 +1,30 @@
+{#- schema.org structured data: Organization + WebPage.
+    Reads: site.name/logo/email/address/areaServed (content/site.json),
+    schema.orgDescription/addressRegion/webPageName/webPageDescription (locale file).
+    A site with other needs (LocalBusiness, Product…) overrides this file in src/site-kit/. -#}
+{% set address = {
+  "@type": "PostalAddress",
+  "streetAddress": site.address.street,
+  "postalCode": site.address.postalCode,
+  "addressLocality": site.address.locality,
+  "addressRegion": schema.addressRegion,
+  "addressCountry": site.address.country
+} if site.address else undefined %}
+{% set organization = {
+  "@type": "Organization",
+  "name": site.name,
+  "url": siteUrl,
+  "logo": assetUrl(site.logo) if site.logo else undefined,
+  "description": schema.orgDescription,
+  "address": address,
+  "contactPoint": { "@type": "ContactPoint", "email": site.email, "contactType": "sales" } if site.email else undefined,
+  "areaServed": site.areaServed
+} %}
+{% set webPage = {
+  "@type": "WebPage",
+  "name": schema.webPageName,
+  "description": schema.webPageDescription,
+  "url": page.url,
+  "inLanguage": page.lang
+} %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": [organization, webPage] } | json }}</script>

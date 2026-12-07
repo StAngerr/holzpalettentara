@@ -1,0 +1,39 @@
+{#- SEO <head>: title, description, canonical, hreflang (+ x-default), Open Graph,
+    Twitter card, icons, theme colour.
+    Reads: meta.* (locale file), site.* (content/site.json), page, languages. -#}
+<meta charset="utf-8" />
+<meta name="viewport" content="{{ site.viewport or 'width=device-width, initial-scale=1' }}" />
+<title>{{ meta.title }}</title>
+<meta name="description" content="{{ meta.description }}" />
+<meta name="robots" content="{{ meta.robots or 'index, follow' }}" />
+{% if meta.keywords %}<meta name="keywords" content="{{ meta.keywords }}" />{% endif %}
+<meta name="author" content="{{ site.name }}" />
+{% if site.themeColor %}<meta name="theme-color" content="{{ site.themeColor }}" />{% endif %}
+
+<link rel="canonical" href="{{ page.url }}" />
+{% for language in languages %}
+<link rel="alternate" hreflang="{{ language.code }}" href="{{ language.url }}" />
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ languages[0].url }}" />
+
+{% if site.favicon %}<link rel="icon" href="{{ asset(site.favicon) }}" type="{{ mimeType(site.favicon) }}" />{% endif %}
+{% if site.appleTouchIcon %}<link rel="apple-touch-icon" href="{{ asset(site.appleTouchIcon) }}" />{% endif %}
+{% for origin in site.preconnect or [] %}
+<link rel="preconnect" href="{{ origin }}" crossorigin />
+{% endfor %}
+
+<meta property="og:title" content="{{ meta.ogTitle or meta.title }}" />
+<meta property="og:description" content="{{ meta.ogDescription or meta.description }}" />
+{% if site.socialImage %}<meta property="og:image" content="{{ assetUrl(site.socialImage) }}" />{% endif %}
+<meta property="og:url" content="{{ page.url }}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="{{ site.name }}" />
+<meta property="og:locale" content="{{ page.locale }}" />
+{% for language in languages %}{% if not language.current %}
+<meta property="og:locale:alternate" content="{{ language.locale }}" />
+{% endif %}{% endfor %}
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ meta.ogTitle or meta.title }}" />
+<meta name="twitter:description" content="{{ meta.ogDescription or meta.description }}" />
+{% if site.socialImage %}<meta name="twitter:image" content="{{ assetUrl(site.socialImage) }}" />{% endif %}

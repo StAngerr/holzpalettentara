@@ -1,3 +1,13 @@
 node_modules
 
 .idea
+
+# Local AI assistant context (personal, not shared)
+CLAUDE.local.md
+.claude/context/
+
+# Build caches (site-kit processed assets)
+.cache/
+
+# Wrangler local state
+.wrangler/

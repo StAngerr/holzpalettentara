@@ -1,0 +1,23 @@
+{
+  "name": "Holz, Paletten & TARA",
+  "email": "info@holzpalettentara.de",
+  "address": {
+    "street": "Weilertsweg 15",
+    "postalCode": "64739",
+    "locality": "Höchst i. Odw.",
+    "country": "DE",
+    "countryName": "Deutschland"
+  },
+  "areaServed": ["DE", "FR", "BE", "LU", "CH", "PL", "UA", "BY"],
+  "logo": "logo.svg",
+  "favicon": "logo.svg",
+  "appleTouchIcon": "logo.svg",
+  "socialImage": "hero-banner.jpeg",
+  "themeColor": "#0C2556",
+  "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0",
+  "emailjs": {
+    "serviceId": "service_01l4rfr",
+    "templateId": "template_0kn9kjw",
+    "publicKey": "u4TiNd7v6hiobDLVS"
+  }
+}

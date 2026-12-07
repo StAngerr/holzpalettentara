@@ -1,19 +1,37 @@
 {
   "name": "holzpalettentara",
   "version": "1.0.0",
-  "description": "Lnading page",
-  "main": "index.html",
+  "description": "Landing page for Holz, Paletten & TARA (DE/EN/PL/FR), built with the local site-kit pipeline",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
-    "build": "node build.js",
-    "deploy": "node build.js && gh-pages -d dist",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "site-kit build",
+    "build:assets": "site-kit build --only assets",
+    "build:styles": "site-kit build --only styles",
+    "build:scripts": "site-kit build --only scripts",
+    "build:pages": "site-kit build --only pages",
+    "dev": "site-kit dev",
+    "serve": "site-kit serve",
+    "preview": "site-kit build && prod-server serve dist",
+    "perf": "site-kit build && prod-server measure dist",
+    "check": "site-kit check",
+    "typecheck": "npm run typecheck --workspace site-kit && npm run typecheck --workspace prod-server && tsc -p src/scripts",
+    "deploy": "site-kit build && gh-pages -d dist"
   },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "tailwindcss": "^4.2.2"
-  },
+  "browserslist": [
+    "defaults"
+  ],
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "@emailjs/browser": "^4.4.1",
+    "@fortawesome/free-solid-svg-icons": "6.7.2",
+    "gh-pages": "^6.3.0",
+    "prod-server": "*",
+    "site-kit": "*"
   }
 }

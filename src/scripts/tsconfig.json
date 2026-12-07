@@ -1,0 +1,16 @@
+{
+  // Type-checks the browser scripts (DOM types) via JSDoc; esbuild does the actual build.
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "types": [],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["./**/*.js"]
+}

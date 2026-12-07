@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "title": "Holzpaletten kaufen – Palettenhandel in Westdeutschland | TARA",
+    "description": "Holz, Paletten & TARA – Ihr Palettenhandel in Westdeutschland. Europaletten, Einwegpaletten und Mehrwegpaletten aus Osteuropa. Schnelle Lieferung, faire Preise.",
+    "keywords": "Holzpaletten, Europaletten, Paletten kaufen, Palettenhandel, Holzpaletten Deutschland, Paletten Großhandel, Einwegpaletten, Mehrwegpaletten, Paletten Lieferant, Paletten Westdeutschland",
+    "ogTitle": "Holzpaletten kaufen – Palettenhandel in Westdeutschland | TARA",
+    "ogDescription": "Europaletten, Einwegpaletten und Mehrwegpaletten aus Osteuropa. Schnelle Lieferung und faire Preise von Holz, Paletten & TARA."
+  },
+  "schema": {
+    "orgDescription": "Palettenhandel in Westdeutschland – Europaletten, Einwegpaletten und Mehrwegpaletten aus Osteuropa.",
+    "addressRegion": "Hessen",
+    "webPageName": "Holzpaletten kaufen – Palettenhandel in Westdeutschland",
+    "webPageDescription": "Holz, Paletten & TARA – Ihr Palettenhandel in Westdeutschland. Europaletten, Einwegpaletten und Mehrwegpaletten aus Osteuropa."
+  },
+  "nav": {
+    "ariaLabel": "Hauptnavigation",
+    "about": "Über uns",
+    "services": "Dienstleistungen",
+    "partners": "Partner",
+    "map": "Standorte",
+    "supplier": "Lieferant werden",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "heading": "Holzpaletten, auf die Sie zählen können",
+    "cta": "Kontaktieren Sie uns"
+  },
+  "about": {
+    "heading": "Über unser Unternehmen",
+    "p1": "Hinter unserem Unternehmen stehen langjährige Erfahrung, fundiertes Branchenwissen und die Überzeugung, dass gute Geschäftsbeziehungen auf Vertrauen, Zuverlässigkeit und persönlicher Zusammenarbeit basieren.",
+    "p2": "Nach rund 20 Jahren Berufserfahrung als Angestellter in der Palettenbranche habe ich mich dazu entschieden, meinen eigenen Weg zu gehen und ein eigenes Unternehmen aufzubauen. Seit rund zehn Jahren widme ich mich mit großem Engagement dem An- und Verkauf von Paletten und der Entwicklung langfristiger Partnerschaften mit Kunden und Lieferanten.",
+    "p3": "Mit Sitz in Höchst im Odenwald, im Herzen Südhessens, betreuen wir Kunden aus unterschiedlichen Branchen und bieten individuelle Lösungen rund um den Palettenhandel, die Qualitätssicherung und internationale Lieferketten. Dabei profitieren unsere Geschäftspartner nicht nur von unserer langjährigen Erfahrung, sondern auch von einem über die Jahre gewachsenen Netzwerk zuverlässiger Lieferanten und Geschäftspartner, insbesondere in Osteuropa.",
+    "p4": "Wir begleiten unsere Kunden durch den gesamten Prozess – von der Vertragsgestaltung über die Organisation der Lieferung bis hin zur Bereitstellung der erforderlichen Dokumente, der Verzollung und der Transportlogistik. Dabei legen wir großen Wert auf eine reibungslose Abwicklung, gleichbleibende Qualität und termingerechte Lieferungen.",
+    "p5": "Was uns auszeichnet, ist die persönliche Zusammenarbeit. Wir setzen auf langfristige Kundenbeziehungen statt auf kurzfristige Geschäfte. Ehrliche Kommunikation, faire Preise und ein offener Umgang miteinander bilden für uns die Grundlage einer erfolgreichen Partnerschaft. Unsere Lösungen richten sich nach den individuellen Anforderungen unserer Kunden – flexibel, zuverlässig und mit einem klaren Blick für Qualität und Wirtschaftlichkeit.",
+    "listHeading": "Was Sie von uns erwarten können",
+    "li1": "Rund 30 Jahre Branchenerfahrung und umfassendes Fachwissen",
+    "li2": "Ein gewachsenes Netzwerk zuverlässiger Lieferanten und Geschäftspartner",
+    "li3": "Individuelle und flexible Lösungen für unterschiedliche Branchen",
+    "li4": "Hohe Qualitätsstandards und zuverlässige Lieferungen",
+    "li5": "Faire, transparente Preise und eine verlässliche Abwicklung",
+    "li6": "Persönliche Betreuung und langfristige Geschäftsbeziehungen",
+    "li7": "Verantwortungsbewusste Beschaffung und nachhaltiges Handeln",
+    "closing": "Wir verstehen uns nicht nur als Lieferant, sondern als langfristiger Partner an Ihrer Seite. Unser Ziel ist es, unsere Kunden persönlich, zuverlässig und kompetent zu unterstützen – mit Erfahrung, auf die man sich verlassen kann, und einer Zusammenarbeit, die über einzelne Geschäfte hinausgeht.",
+    "imgAlt": "Inhaber von Holz, Paletten & TARA – Ihr Ansprechpartner für Palettenhandel und Holzpaletten im Odenwald",
+    "imgCaption": "Inhaber und Gründer"
+  },
+  "services": {
+    "heading": "Unsere Leistungen",
+    "logistics": {
+      "imgAlt": "LKW mit EPAL Europaletten auf der Autobahn – Palettenlieferung und Logistik",
+      "title": "Logistik",
+      "li1": "Schnelle Lieferung",
+      "li2": "Zuverlässiger Transport",
+      "li3": "Präzise Planung",
+      "li4": "Europaweite Reichweite"
+    },
+    "retail": {
+      "imgAlt": "Palettenlager mit Einwegpaletten und Mehrwegpaletten",
+      "title": "Einzelhandel",
+      "li1": "Flexible Mengen",
+      "li2": "Faire Preise",
+      "li3": "Sofort verfügbar",
+      "li4": "Kundenorientiert"
+    },
+    "distribution": {
+      "imgAlt": "Palettenlieferung und Logistik für den Großhandel",
+      "title": "Vertrieb",
+      "li1": "Effiziente Prozesse",
+      "li2": "Persönlicher Service",
+      "li3": "Direkter Kontakt"
+    },
+    "warehouse": {
+      "imgAlt": "Lagerhalle für Holzpaletten und Europaletten",
+      "title": "Lager",
+      "li1": "Große Kapazitäten",
+      "li2": "Sichere Lagerung",
+      "li3": "Schneller Umschlag",
+      "li4": "Permanente Verfügbarkeit"
+    }
+  },
+  "partners": {
+    "heading": "Unsere Partner",
+    "p1": "Wir arbeiten sowohl mit großen Konzernen als auch mit kleinen und mittelständischen Unternehmen zusammen. Dabei setzen wir auf einen individuellen Ansatz für jeden Kunden und bleiben in Planung, Mengen und Lieferfenstern bewusst flexibel.",
+    "p2": "Unser Team passt sich schnell an konkrete Anforderungen an und bietet einen konstant hochwertigen, termingerechten Service im Palettenhandel.",
+    "tag1": "Industrie",
+    "tag2": "Logistik",
+    "tag3": "Lebensmittel",
+    "tag4": "Handel",
+    "tag5": "Produktion",
+    "card1": {
+      "name": "Logistikpartner",
+      "alt": "Partner aus der Logistikbranche im Palettenhandel"
+    },
+    "card2": {
+      "name": "Großhandel",
+      "alt": "Partner aus dem Großhandel für Holzpaletten"
+    },
+    "card3": {
+      "name": "Industrie",
+      "alt": "Partner aus der Industrie für Europaletten"
+    },
+    "card4": {
+      "name": "Einzelhandel",
+      "alt": "Partner aus dem Einzelhandel für Mehrwegpaletten"
+    },
+    "card5": {
+      "name": "Lebensmittel",
+      "alt": "Partner aus der Lebensmittelbranche mit Bedarf an Holzpaletten"
+    },
+    "cta": "Partner werden"
+  },
+  "map": {
+    "heading": "Internationaler Service in Europa",
+    "description": "Wir bieten Dienstleistungen in verschiedenen europäischen Ländern an, darunter Deutschland, Frankreich, Belgien, Luxemburg, die Schweiz, Polen, die Ukraine und Belarus.",
+    "svgAriaLabel": "Europakarte – internationaler Palettenhandel und Lieferung von Holzpaletten in ganz Europa"
+  },
+  "supplier": {
+    "heading": "Lieferant werden",
+    "intro": "Wir sind stets auf der Suche nach zuverlässigen, qualitätsbewussten Lieferanten. Werden Sie Teil unseres Netzwerks und beliefern Sie uns mit hochwertigen EPAL-Europaletten.",
+    "certCard": {
+      "heading": "EPAL-Zertifizierung & EU-Normen",
+      "li1": "Gültige EPAL-Lizenz und IPPC-Kennzeichnung (Wärmebehandlung HT gemäß ISPM 15)",
+      "li2": "Übereinstimmung mit EN\u00a013698-1 (Maße 800\u00a0×\u00a01200\u00a0mm, Toleranzen eingehalten)",
+      "li3": "Einhaltung der EU-Holzhandelsverordnung (EUTR / EU 995/2010) — lückenlose Rückverfolgbarkeit des Holzes",
+      "li4": "Tragfähigkeit: mind. 1.500\u00a0kg statisch, 1.000\u00a0kg dynamisch, 750\u00a0kg auf einem Regal",
+      "li5": "Nachhaltiges Holz aus zertifizierter Forstwirtschaft (FSC® oder PEFC™ bevorzugt)"
+    },
+    "qualityCard": {
+      "heading": "Unsere Qualitätsanforderungen",
+      "li1": "Nur neue oder sorgfältig reparierte Paletten — keine minderwertigen Reparaturen mit nicht zertifiziertem Material",
+      "li2": "Saubere, trockene und schimmelfreie Ware — maximale Holzfeuchtigkeit 22\u00a0%",
+      "li3": "Klare Sortierung nach Qualitätsklassen (A, B, C) und transparente Dokumentation je Lieferung",
+      "li4": "Zuverlässige Lieferfähigkeit, feste Mengen und Einhaltung vereinbarter Liefertermine",
+      "li5": "Gültige Unternehmensunterlagen: Handelsregistereintrag, Umsatzsteuer-ID und Exportgenehmigungen"
+    },
+    "stepsHeading": "So werden Sie unser Lieferant",
+    "step1": {
+      "title": "Kontaktaufnahme",
+      "desc": "Senden Sie uns eine kurze Anfrage mit Informationen zu Ihrem Unternehmen und Ihren Kapazitäten."
+    },
+    "step2": {
+      "title": "Prüfung & Zertifizierung",
+      "desc": "Wir prüfen Ihre EPAL-Zertifikate, Produktionsunterlagen und Qualitätsnachweise sorgfältig."
+    },
+    "step3": {
+      "title": "Bemusterung",
+      "desc": "Nach positiver Prüfung fordern wir eine Musterlieferung an und bewerten die Palettenqualität vor Ort."
+    },
+    "step4": {
+      "title": "Partnerschaft",
+      "desc": "Bei bestandener Qualitätsprüfung schließen wir einen langfristigen Liefervertrag mit fairen Konditionen."
+    },
+    "ctaHeading": "Bereit, unser Lieferant zu werden?",
+    "ctaSubtext": "Kontaktieren Sie uns noch heute — wir freuen uns auf eine langfristige, vertrauensvolle Zusammenarbeit.",
+    "ctaBtn": "Jetzt Kontakt aufnehmen"
+  },
+  "footer": {
+    "contactHeading": "Kontaktdaten",
+    "contactSubtext": "Sie erreichen uns direkt per E-Mail oder schnell über unser Kontaktformular.",
+    "emailLabel": "E-Mail",
+    "formPrompt": "Oder durch das Ausfüllen unseres Formulars:",
+    "formBtn": "Kontaktformular öffnen",
+    "navAriaLabel": "Footer-Navigation",
+    "copyright": "Alle Rechte vorbehalten."
+  },
+  "modal": {
+    "heading": "Kontaktieren Sie uns",
+    "closeLabel": "Dialog schließen",
+    "typePrivate": "Privatperson",
+    "typeCompany": "Unternehmen",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "companyName": "Firmenname",
+    "companyWebsite": "Webseite",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "message": "Ihre Nachricht",
+    "submit": "Nachricht senden"
+  },
+  "js": {
+    "rateLimitStatus": "Sie haben bereits mehrere Anfragen gesendet. Für weitere Anliegen schreiben Sie uns bitte direkt per E-Mail:",
+    "sending": "Wird gesendet...",
+    "successMsg": "Nachricht erfolgreich gesendet!",
+    "errorMsg": "Ihre Nachricht konnte leider nicht gesendet werden. Ihre Eingaben bleiben erhalten – bitte schreiben Sie uns direkt per E-Mail:"
+  }
+}

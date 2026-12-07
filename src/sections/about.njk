@@ -1,0 +1,86 @@
+<section
+  id="about"
+  class="relative bg-white py-24 px-20"
+  aria-labelledby="about-heading"
+>
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-aside">
+        <h2
+          id="about-heading"
+          class="border-b border-gray-300 text-5xl pb-7 mb-12"
+        >
+          {{ about.heading }}
+        </h2>
+        <figure class="about-portrait">
+          <div class="about-portrait-frame">
+            <div class="matrix about-portrait-matrix"></div>
+            {{ image("about-owner.webp", {
+              alt: about.imgAlt,
+              class: "about-portrait-img",
+              sizes: "(max-width: 768px) 240px, 320px",
+              loading: "lazy"
+            }) }}
+          </div>
+          <figcaption class="about-portrait-caption">
+            {{ about.imgCaption }}
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="about-body">
+        <p class="about-lead">{{ about.p1 }}</p>
+        <p>{{ about.p2 }}</p>
+        <p>{{ about.p3 }}</p>
+        <p>{{ about.p4 }}</p>
+        <p>{{ about.p5 }}</p>
+      </div>
+    </div>
+
+    <div class="bg-[#EFF5F9] rounded-2xl p-8 sm:p-10 mt-16">
+      <div class="flex items-center gap-3 mb-6">
+        <div class="bg-[#0C2556] rounded-full p-3 flex-shrink-0">
+          {{ icon("handshake", "text-white text-lg") }}
+        </div>
+        <h3 class="text-xl font-semibold text-[#0C2556]">
+          {{ about.listHeading }}
+        </h3>
+      </div>
+      <ul class="about-values text-slate-700 text-base">
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li1 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li2 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li3 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li4 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li5 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li6 }}</span>
+        </li>
+        <li class="flex items-start gap-3">
+          {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+          <span>{{ about.li7 }}</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="about-closing">
+      <span class="about-closing-line" aria-hidden="true"></span>
+      <p>{{ about.closing }}</p>
+    </div>
+  </div>
+</section>

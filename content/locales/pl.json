@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "title": "Palety drewniane i europalety – Dostawca palet Niemcy | TARA",
+    "description": "Holz, Paletten & TARA – Twój dostawca palet w zachodnioniemieckich Niemczech. Europalety, palety jednorazowe i wielorazowe ze Wschodniej Europy. Szybka dostawa, uczciwe ceny.",
+    "keywords": "palety drewniane, europalety, handel paletami, dostawca palet Niemcy, palety hurtowe Europa, palety jednorazowe, palety wielorazowe, palety EPAL",
+    "ogTitle": "Palety drewniane i europalety – Dostawca palet Niemcy | TARA",
+    "ogDescription": "Europalety, palety jednorazowe i wielorazowe ze Wschodniej Europy. Szybka dostawa i uczciwe ceny od Holz, Paletten & TARA."
+  },
+  "schema": {
+    "orgDescription": "Handel paletami w zachodnich Niemczech – europalety, palety jednorazowe i wielorazowe ze Wschodniej Europy.",
+    "addressRegion": "Hesja",
+    "webPageName": "Palety drewniane i europalety – Dostawca palet Niemcy | TARA",
+    "webPageDescription": "Holz, Paletten & TARA – Twój dostawca palet w zachodnich Niemczech. Europalety, palety jednorazowe i wielorazowe ze Wschodniej Europy."
+  },
+  "nav": {
+    "ariaLabel": "Główna nawigacja",
+    "about": "O nas",
+    "services": "Usługi",
+    "partners": "Partnerzy",
+    "map": "Lokalizacje",
+    "supplier": "Zostań dostawcą",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "heading": "Palety drewniane, na które możesz liczyć",
+    "cta": "Skontaktuj się z nami"
+  },
+  "about": {
+    "heading": "O naszej firmie",
+    "p1": "Za naszą firmą stoi wieloletnie doświadczenie, gruntowna wiedza branżowa oraz przekonanie, że dobre relacje biznesowe opierają się na zaufaniu, niezawodności i osobistej współpracy.",
+    "p2": "Po około 20 latach doświadczenia zawodowego jako pracownik etatowy w branży paletowej postanowiłem pójść własną drogą i zbudować własną firmę. Od około dziesięciu lat z dużym zaangażowaniem zajmuję się kupnem i sprzedażą palet oraz rozwijaniem długoterminowych partnerstw z klientami i dostawcami.",
+    "p3": "Nasza siedziba znajduje się w Höchst im Odenwald, w sercu południowej Hesji. Obsługujemy klientów z różnych branż i oferujemy indywidualne rozwiązania w zakresie handlu paletami, zapewnienia jakości i międzynarodowych łańcuchów dostaw. Nasi partnerzy biznesowi korzystają nie tylko z naszego wieloletniego doświadczenia, ale także z budowanej przez lata sieci niezawodnych dostawców i partnerów handlowych, zwłaszcza w Europie Wschodniej.",
+    "p4": "Towarzyszymy naszym klientom przez cały proces – od przygotowania umowy, przez organizację dostawy, aż po dostarczenie wymaganych dokumentów, odprawę celną i logistykę transportu. Przywiązujemy dużą wagę do sprawnej realizacji, stałej jakości i terminowych dostaw.",
+    "p5": "Wyróżnia nas osobista współpraca. Stawiamy na długoterminowe relacje z klientami zamiast na krótkoterminowe transakcje. Szczera komunikacja, uczciwe ceny i otwarte relacje są dla nas podstawą udanego partnerstwa. Nasze rozwiązania dopasowujemy do indywidualnych wymagań klientów – elastycznie, niezawodnie i z wyraźnym naciskiem na jakość i opłacalność.",
+    "listHeading": "Czego możesz od nas oczekiwać",
+    "li1": "Około 30 lat doświadczenia w branży i szeroka wiedza fachowa",
+    "li2": "Rozbudowana sieć niezawodnych dostawców i partnerów biznesowych",
+    "li3": "Indywidualne i elastyczne rozwiązania dla różnych branż",
+    "li4": "Wysokie standardy jakości i niezawodne dostawy",
+    "li5": "Uczciwe, przejrzyste ceny i rzetelna realizacja zamówień",
+    "li6": "Osobista opieka i długoterminowe relacje biznesowe",
+    "li7": "Odpowiedzialne zaopatrzenie i zrównoważone działanie",
+    "closing": "Nie jesteśmy tylko dostawcą, lecz długoterminowym partnerem u Twojego boku. Naszym celem jest wspieranie klientów osobiście, niezawodnie i kompetentnie – z doświadczeniem, na którym można polegać, i współpracą wykraczającą poza pojedyncze transakcje.",
+    "imgAlt": "Właściciel firmy Holz, Paletten & TARA – Twój partner w handlu paletami drewnianymi w regionie Odenwald",
+    "imgCaption": "Właściciel i założyciel"
+  },
+  "services": {
+    "heading": "Nasze usługi",
+    "logistics": {
+      "imgAlt": "Ciężarówka z europaletami EPAL na autostradzie – dostawa palet i logistyka",
+      "title": "Logistyka",
+      "li1": "Szybka dostawa",
+      "li2": "Niezawodny transport",
+      "li3": "Precyzyjne planowanie",
+      "li4": "Zasięg ogólnoeuropejski"
+    },
+    "retail": {
+      "imgAlt": "Magazyn palet z paletami jednorazowymi i wielorazowymi",
+      "title": "Handel detaliczny",
+      "li1": "Elastyczne ilości",
+      "li2": "Uczciwe ceny",
+      "li3": "Natychmiast dostępne",
+      "li4": "Zorientowanie na klienta"
+    },
+    "distribution": {
+      "imgAlt": "Dostawa palet i logistyka dla hurtowni",
+      "title": "Dystrybucja",
+      "li1": "Efektywne procesy",
+      "li2": "Obsługa osobista",
+      "li3": "Bezpośredni kontakt"
+    },
+    "warehouse": {
+      "imgAlt": "Hala magazynowa dla palet drewnianych i europalet",
+      "title": "Magazynowanie",
+      "li1": "Duże pojemności",
+      "li2": "Bezpieczne przechowywanie",
+      "li3": "Szybki obrót",
+      "li4": "Stała dostępność"
+    }
+  },
+  "partners": {
+    "heading": "Nasi partnerzy",
+    "p1": "Współpracujemy zarówno z dużymi korporacjami, jak i małymi oraz średnimi przedsiębiorstwami. Stosujemy indywidualne podejście do każdego klienta i pozostajemy świadomie elastyczni w planowaniu, ilościach i oknach dostaw.",
+    "p2": "Nasz zespół szybko dostosowuje się do konkretnych wymagań i świadczy stale wysokiej jakości, terminowe usługi w handlu paletami.",
+    "tag1": "Przemysł",
+    "tag2": "Logistyka",
+    "tag3": "Żywność",
+    "tag4": "Handel",
+    "tag5": "Produkcja",
+    "card1": {
+      "name": "Partner logistyczny",
+      "alt": "Partner z sektora logistyki w handlu paletami"
+    },
+    "card2": {
+      "name": "Hurt",
+      "alt": "Partner z sektora hurtowego dla palet drewnianych"
+    },
+    "card3": {
+      "name": "Przemysł",
+      "alt": "Partner z sektora przemysłowego dla europalet"
+    },
+    "card4": {
+      "name": "Handel detaliczny",
+      "alt": "Partner z sektora detalicznego dla palet wielorazowych"
+    },
+    "card5": {
+      "name": "Żywność",
+      "alt": "Partner z sektora spożywczego wymagający palet drewnianych"
+    },
+    "cta": "Zostań partnerem"
+  },
+  "map": {
+    "heading": "Obsługa międzynarodowa w Europie",
+    "description": "Świadczymy usługi w różnych krajach europejskich, w tym w Niemczech, Francji, Belgii, Luksemburgu, Szwajcarii, Polsce, Ukrainie i Białorusi.",
+    "svgAriaLabel": "Mapa Europy – międzynarodowy handel paletami i dostawy palet drewnianych w całej Europie"
+  },
+  "supplier": {
+    "heading": "Zostań dostawcą",
+    "intro": "Stale poszukujemy niezawodnych, dbających o jakość dostawców. Dołącz do naszej sieci i dostarczaj nam wysokiej jakości europalety EPAL.",
+    "certCard": {
+      "heading": "Certyfikacja EPAL i normy UE",
+      "li1": "Ważna licencja EPAL i oznakowanie IPPC (obróbka cieplna HT zgodnie z ISPM 15)",
+      "li2": "Zgodność z EN\u00a013698-1 (wymiary 800\u00a0×\u00a01200\u00a0mm, zachowane tolerancje)",
+      "li3": "Zgodność z rozporządzeniem UE w sprawie drewna (EUTR / UE 995/2010) — pełna identyfikowalność drewna",
+      "li4": "Nośność: min. 1\u00a0500\u00a0kg statyczna, 1\u00a0000\u00a0kg dynamiczna, 750\u00a0kg na regale",
+      "li5": "Zrównoważone drewno z certyfikowanej gospodarki leśnej (preferowane FSC® lub PEFC™)"
+    },
+    "qualityCard": {
+      "heading": "Nasze wymagania jakościowe",
+      "li1": "Wyłącznie nowe lub starannie naprawione palety — brak napraw niskiej jakości z niecertyfikowanego materiału",
+      "li2": "Towar czysty, suchy i wolny od pleśni — maksymalna wilgotność drewna 22\u00a0%",
+      "li3": "Wyraźna segregacja według klas jakości (A, B, C) i przejrzysta dokumentacja na każdą dostawę",
+      "li4": "Niezawodna zdolność dostaw, stałe ilości i przestrzeganie uzgodnionych terminów dostaw",
+      "li5": "Ważne dokumenty firmowe: wyciąg z rejestru handlowego, NIP UE i zezwolenia eksportowe"
+    },
+    "stepsHeading": "Jak zostać naszym dostawcą",
+    "step1": {
+      "title": "Kontakt",
+      "desc": "Wyślij nam krótkie zapytanie z informacjami o swojej firmie i możliwościach produkcyjnych."
+    },
+    "step2": {
+      "title": "Weryfikacja i certyfikacja",
+      "desc": "Dokładnie sprawdzamy Twoje certyfikaty EPAL, dokumenty produkcyjne i zapisy dotyczące jakości."
+    },
+    "step3": {
+      "title": "Dostawa próbna",
+      "desc": "Po pozytywnej weryfikacji prosimy o dostawę próbną i oceniamy jakość palet na miejscu."
+    },
+    "step4": {
+      "title": "Partnerstwo",
+      "desc": "Po pozytywnym przejściu kontroli jakości zawieramy długoterminową umowę dostawczą na uczciwych warunkach."
+    },
+    "ctaHeading": "Gotowy, aby zostać naszym dostawcą?",
+    "ctaSubtext": "Skontaktuj się z nami już dziś — cieszymy się na długoterminową, opartą na zaufaniu współpracę.",
+    "ctaBtn": "Skontaktuj się teraz"
+  },
+  "footer": {
+    "contactHeading": "Dane kontaktowe",
+    "contactSubtext": "Możesz skontaktować się z nami bezpośrednio przez e-mail lub szybko za pośrednictwem naszego formularza kontaktowego.",
+    "emailLabel": "E-mail",
+    "formPrompt": "Lub wypełniając nasz formularz:",
+    "formBtn": "Otwórz formularz kontaktowy",
+    "navAriaLabel": "Nawigacja w stopce",
+    "copyright": "Wszelkie prawa zastrzeżone."
+  },
+  "modal": {
+    "heading": "Skontaktuj się z nami",
+    "closeLabel": "Zamknij okno dialogowe",
+    "typePrivate": "Osoba prywatna",
+    "typeCompany": "Firma",
+    "firstName": "Imię",
+    "lastName": "Nazwisko",
+    "companyName": "Nazwa firmy",
+    "companyWebsite": "Strona internetowa",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "message": "Twoja wiadomość",
+    "submit": "Wyślij wiadomość"
+  },
+  "js": {
+    "rateLimitStatus": "Wysłano już kilka zapytań. W dalszych sprawach prosimy o kontakt bezpośrednio przez e-mail:",
+    "sending": "Wysyłanie...",
+    "successMsg": "Wiadomość wysłana pomyślnie!",
+    "errorMsg": "Niestety nie udało się wysłać wiadomości. Wpisane dane zostały zachowane – prosimy o kontakt bezpośrednio przez e-mail:"
+  }
+}

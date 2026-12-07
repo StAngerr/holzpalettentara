@@ -1,0 +1,14 @@
+{#- Generic HTML document shell. Sites extend this from their own layout and fill
+    the blocks; override any include by adding the same path under src/. -#}
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    {% include "site-kit/head.njk" %}
+    {% block head %}{% endblock %}
+    {% include "site-kit/json-ld.njk" %}
+    {{ iconCredits() }}
+  </head>
+  <body{% block bodyAttributes %}{% endblock %}>
+    {% block body %}{% endblock %}
+  </body>
+</html>

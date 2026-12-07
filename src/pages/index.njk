@@ -1,0 +1,11 @@
+{#- Landing page. Rendered once per language: dist/index.html, dist/en/index.html, … -#}
+{% extends "layouts/base.njk" %}
+
+{% block main %}
+{% include "sections/hero.njk" %}
+{% include "sections/services.njk" %}
+{% include "sections/partners.njk" %}
+{% include "sections/map.njk" %}
+{% include "sections/supplier.njk" %}
+{% include "sections/about.njk" %}
+{% endblock %}

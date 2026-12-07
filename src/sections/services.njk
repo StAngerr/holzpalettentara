@@ -1,0 +1,126 @@
+<section
+  id="services"
+  class="py-24 px-20 text-center relative overflow-hidden"
+  aria-labelledby="services-heading"
+>
+  <h2
+    id="services-heading"
+    class="service-header text-4xl font-bold mb-12 relative inline-block"
+  >
+    {{ services.heading }}
+    <span
+      class="service-header-underline block w-16 h-1 absolute left-1/2 transform -translate-x-1/2 -bottom-2"
+    ></span>
+  </h2>
+  <div class="grid grid-cols-2 gap-8 max-w-[50rem] mx-auto">
+    <div class="space-y-8">
+      <div class="space-y-4">
+        <div class="relative w-96 h-72 mx-auto overflow-hidden rounded">
+          {{ image("truck_epal.jpg", {
+            alt: services.logistics.imgAlt,
+            class: "w-full h-full object-cover",
+            sizes: "(max-width: 1024px) 520px, 384px",
+            loading: "lazy"
+          }) }}
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-[#0C2556]/90 via-[#0C2556]/55 to-transparent"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 p-4 text-left text-white"
+          >
+            <h3 class="text-2xl font-semibold mb-2">
+              {{ services.logistics.title }}
+            </h3>
+            <ul class="list-disc pl-5 text-sm space-y-1">
+              <li>{{ services.logistics.li1 }}</li>
+              <li>{{ services.logistics.li2 }}</li>
+              <li>{{ services.logistics.li3 }}</li>
+              <li>{{ services.logistics.li4 }}</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="space-y-4">
+        <div class="relative w-96 h-72 mx-auto overflow-hidden rounded">
+          {{ image("handshake.jpg", {
+            alt: services.retail.imgAlt,
+            class: "w-full h-full object-cover",
+            sizes: "(max-width: 1024px) 520px, 384px",
+            loading: "lazy"
+          }) }}
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-[#0C2556]/90 via-[#0C2556]/55 to-transparent"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 p-4 text-left text-white"
+          >
+            <h3 class="text-2xl font-semibold mb-2">
+              {{ services.retail.title }}
+            </h3>
+            <ul class="list-disc pl-5 text-sm space-y-1">
+              <li>{{ services.retail.li1 }}</li>
+              <li>{{ services.retail.li2 }}</li>
+              <li>{{ services.retail.li3 }}</li>
+              <li>{{ services.retail.li4 }}</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="space-y-8">
+      <div class="space-y-4">
+        <div class="relative w-96 h-72 mx-auto overflow-hidden rounded">
+          {{ image("logistics.jpeg", {
+            alt: services.distribution.imgAlt,
+            class: "w-full h-full object-cover",
+            sizes: "(max-width: 1024px) 520px, 384px",
+            loading: "lazy"
+          }) }}
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-[#0C2556]/90 via-[#0C2556]/55 to-transparent"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 p-4 text-left text-white"
+          >
+            <h3 class="text-2xl font-semibold mb-2">
+              {{ services.distribution.title }}
+            </h3>
+            <ul class="list-disc pl-5 text-sm space-y-1">
+              <li>{{ services.distribution.li1 }}</li>
+              <li>{{ services.distribution.li2 }}</li>
+              <li>{{ services.distribution.li3 }}</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="space-y-4">
+        <div class="relative w-96 h-72 mx-auto overflow-hidden rounded">
+          {{ image("wherehouse1.jpeg", {
+            alt: services.warehouse.imgAlt,
+            class: "w-full h-full object-cover",
+            sizes: "(max-width: 1024px) 520px, 384px",
+            loading: "lazy"
+          }) }}
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-[#0C2556]/90 via-[#0C2556]/55 to-transparent"
+          ></div>
+          <div
+            class="absolute inset-x-0 bottom-0 p-4 text-left text-white"
+          >
+            <h3 class="text-2xl font-semibold mb-2">
+              {{ services.warehouse.title }}
+            </h3>
+            <ul class="list-disc pl-5 text-sm space-y-1">
+              <li>{{ services.warehouse.li1 }}</li>
+              <li>{{ services.warehouse.li2 }}</li>
+              <li>{{ services.warehouse.li3 }}</li>
+              <li>{{ services.warehouse.li4 }}</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="matrix services1"></div>
+  <div class="matrix services2"></div>
+</section>

@@ -1,0 +1,27 @@
+<section
+  id="map"
+  class="h-auto bg-white relative"
+  aria-labelledby="map-heading"
+>
+  <div class="map-layout">
+    <div class="map-description p-8 h-auto">
+      <h2
+        id="map-heading"
+        class="border-b border-white text-2xl pb-7 mb-7"
+      >
+        {{ map.heading }}
+      </h2>
+      <p>{{ map.description }}</p>
+    </div>
+    <div class="map-visual">
+      <object
+        data="{{ asset('europe-map.svg') }}"
+        type="image/svg+xml"
+        class="map-object"
+        aria-label="{{ map.svgAriaLabel }}"
+      ></object>
+    </div>
+  </div>
+  <div class="matrix map1"></div>
+  <div class="matrix map2"></div>
+</section>

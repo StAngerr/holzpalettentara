@@ -1,0 +1,10 @@
+/* Stylesheet entry (site.config.mjs → styles.entries["main.css"]).
+   Tailwind v4 is compiled at build time by site-kit: only classes found in the
+   @source files end up in the output, then Lightning CSS minifies it for the
+   browserslist targets in package.json. */
+@import "tailwindcss" source(none);
+@import "./fonts.css";
+@import "./site.css";
+
+@source "../**/*.njk";
+@source "../scripts/**/*.js";

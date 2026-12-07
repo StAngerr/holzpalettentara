@@ -1,0 +1,171 @@
+<section
+  id="supplier"
+  class="bg-white py-24 px-20 relative overflow-hidden"
+  aria-labelledby="supplier-heading"
+>
+  <div class="max-w-6xl mx-auto relative" style="z-index: 2">
+    <div class="text-center mb-16">
+      <h2
+        id="supplier-heading"
+        class="service-header text-4xl font-bold mb-4 relative inline-block"
+      >
+        {{ supplier.heading }}
+        <span
+          class="service-header-underline block w-16 h-1 absolute left-1/2 transform -translate-x-1/2 -bottom-2"
+        ></span>
+      </h2>
+      <p class="max-w-2xl mx-auto text-lg leading-8 text-slate-600 mt-8">
+        {{ supplier.intro }}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+      <div class="bg-[#EFF5F9] rounded-2xl p-8">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="bg-[#0C2556] rounded-full p-3 flex-shrink-0">
+            {{ icon("certificate", "text-white text-lg") }}
+          </div>
+          <h3 class="text-xl font-semibold text-[#0C2556]">
+            {{ supplier.certCard.heading }}
+          </h3>
+        </div>
+        <ul class="space-y-3 text-slate-700 text-base">
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.certCard.li1 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.certCard.li2 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.certCard.li3 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.certCard.li4 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.certCard.li5 }}</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-[#EFF5F9] rounded-2xl p-8">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="bg-[#0C2556] rounded-full p-3 flex-shrink-0">
+            {{ icon("shield-halved", "text-white text-lg") }}
+          </div>
+          <h3 class="text-xl font-semibold text-[#0C2556]">
+            {{ supplier.qualityCard.heading }}
+          </h3>
+        </div>
+        <ul class="space-y-3 text-slate-700 text-base">
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.qualityCard.li1 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.qualityCard.li2 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.qualityCard.li3 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.qualityCard.li4 }}</span>
+          </li>
+          <li class="flex items-start gap-3">
+            {{ icon("check", "text-[#0C2556] mt-1 flex-shrink-0") }}
+            <span>{{ supplier.qualityCard.li5 }}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mb-16">
+      <h3 class="text-center text-[#0C2556] text-2xl font-semibold mb-10">
+        {{ supplier.stepsHeading }}
+      </h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div
+            class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+          >
+            1
+          </div>
+          <h4 class="font-semibold text-[#0C2556] mb-2">
+            {{ supplier.step1.title }}
+          </h4>
+          <p class="text-slate-600 text-sm leading-6">
+            {{ supplier.step1.desc }}
+          </p>
+        </div>
+        <div class="text-center">
+          <div
+            class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+          >
+            2
+          </div>
+          <h4 class="font-semibold text-[#0C2556] mb-2">
+            {{ supplier.step2.title }}
+          </h4>
+          <p class="text-slate-600 text-sm leading-6">
+            {{ supplier.step2.desc }}
+          </p>
+        </div>
+        <div class="text-center">
+          <div
+            class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+          >
+            3
+          </div>
+          <h4 class="font-semibold text-[#0C2556] mb-2">
+            {{ supplier.step3.title }}
+          </h4>
+          <p class="text-slate-600 text-sm leading-6">
+            {{ supplier.step3.desc }}
+          </p>
+        </div>
+        <div class="text-center">
+          <div
+            class="w-14 h-14 rounded-full bg-[#0C2556] text-white flex items-center justify-center text-xl font-bold mx-auto mb-4"
+          >
+            4
+          </div>
+          <h4 class="font-semibold text-[#0C2556] mb-2">
+            {{ supplier.step4.title }}
+          </h4>
+          <p class="text-slate-600 text-sm leading-6">
+            {{ supplier.step4.desc }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="rounded-2xl bg-[#0C2556] p-10 flex flex-col md:flex-row items-center justify-between gap-6"
+    >
+      <div class="text-white">
+        <p class="text-xl font-semibold mb-2">{{ supplier.ctaHeading }}</p>
+        <p class="text-white/80 text-base leading-7">
+          {{ supplier.ctaSubtext }}
+        </p>
+      </div>
+      <button
+        type="button"
+        data-contact-open
+        class="flex-shrink-0 inline-flex items-center gap-2 bg-white text-[#0C2556] font-semibold px-7 py-4 rounded hover:bg-[#EFF5F9] transition-colors cursor-pointer"
+      >
+        {{ supplier.ctaBtn }} {{ icon("arrow-right") }}
+      </button>
+    </div>
+  </div>
+
+  <div class="matrix supplier1"></div>
+  <div class="matrix supplier2"></div>
+</section>
