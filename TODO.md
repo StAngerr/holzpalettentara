@@ -14,7 +14,8 @@ accessibility, search, speed, form, ownership, client checklist). New facts meas
 - [ ] The MP4 ignores Range requests (always 200 with the full 5.9 MB): test playback in Safari.
 - [ ] Mobile Lighthouse runs still transfer 0.5–2 MB of the hidden hero video.
 - [ ] 404s return an empty body; `/favicon.ico` is 404; no security headers (HSTS, nosniff, referrer-policy).
-- [ ] The old GitHub Pages copy is still online with its canonical on the never-registered `holzpalettentara.de`.
+- [x] The old GitHub Pages copy is still online with its canonical on the never-registered `holzpalettentara.de`.
+  → Unpublished 2026-12-07 (Settings → Pages → Unpublish site; both URLs answer 404). `gh-pages` branch kept.
 - [ ] Contrast below 4.5:1: `text-green-600` success message (3.3:1) and `text-red-500` asterisk (3.8:1).
 - [ ] Header nav order no longer matches the page (`#about` is first in the nav, last on the page).
 - [ ] Form enquiries go browser → EmailJS (US servers) → a private Gmail inbox; switch the recipient to the
@@ -38,7 +39,8 @@ Supersedes the GitHub-Pages/CNAME and "domain doesn't exist" items further down.
 - [ ] **Real contact email:** `content/site.json` still shows `info@holzpalettentara.de`, which cannot receive
   mail. Replace with the client's IONOS address (footer, form fallback, JSON-LD). **[needs input]**
 - [ ] `npm run deploy` and the `/deploy` skill still publish to GitHub Pages; rework them for
-  `wrangler deploy` (and decide whether to switch GitHub Pages off).
+  `wrangler deploy`. Pages is unpublished (2026-12-07): don't run the old deploy, a push to `gh-pages` may
+  republish it.
 - [ ] Add a Cloudflare `_headers` file (1-year cache for hashed assets) and a `404.html` to the build.
 - [ ] Search Console + Bing Webmaster Tools for `holz-paletten-tara.de`, submit `sitemap.xml`.
 
@@ -80,7 +82,7 @@ Recommendations from a fresh source/build review and local DE/FR desktop/mobile/
 
 ### Launch and business decisions
 
-- [ ] **Confirm commercially suitable production hosting before changing Pages settings.** GitHub Pages restricts sites primarily facilitating commercial transactions; a sales-focused quotation site should not assume it is permitted simply because it has no checkout. Choose a suitable host or obtain clear confirmation. This decision takes precedence over the older Pages branch/CNAME tasks below. [GitHub policy](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). **[needs input]**
+- [x] *(Resolved: production runs on Cloudflare Workers since 2026-11-25; GitHub Pages unpublished 2026-12-07.)* **Confirm commercially suitable production hosting before changing Pages settings.** GitHub Pages restricts sites primarily facilitating commercial transactions; a sales-focused quotation site should not assume it is permitted simply because it has no checkout. Choose a suitable host or obtain clear confirmation. This decision takes precedence over the older Pages branch/CNAME tasks below. [GitHub policy](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). **[needs input]**
 - [ ] **Add owner-approved Impressum and privacy information**, with persistent footer links and privacy information at the inquiry form. Inventory actual hosting, EmailJS, CDN/font, analytics and storage data flows; decide consent behavior from those facts. Do not assume a banner or blanket consent checkbox is always required. **[needs input]**
 - [ ] **Confirm B2B versus B2C scope and BFSG applicability.** The current form offers private customers despite the B2B positioning. Establish the real audience and assess applicable obligations/exemptions. Build accessibility into implementation regardless. **[needs input]**
 - [ ] **Verify technical/compliance claims in all translations.** Check pallet load terminology and conditions against actual product specifications; confirm EPAL/licence claims, availability promises, sourcing territories, and EUTR/EUDR wording with the business. **[needs input]**
@@ -131,7 +133,7 @@ Recommendations from a fresh source/build review and local DE/FR desktop/mobile/
 - [ ] **Replace the 5 partner cards' placeholder icons** (`assets/partner-*.svg`, added 2026-10-17 instead of `stub-logo.png`) with real partner logos/names, or keep them
   as industry icons. **[needs input]**
 - [x] **About-section stats** `16+` years / `125+` projects: removed from the page on request (2026-10-17).
-- [ ] **Set up the custom domain.** No `CNAME` is written. Without it, GitHub Pages serves the site under
+- [x] *(Obsolete: the domain runs on Cloudflare, GitHub Pages is unpublished.)* **Set up the custom domain.** No `CNAME` is written. Without it, GitHub Pages serves the site under
   `/holzpalettentara/` (assets and the language switcher are relative now, so the site works there), but all
   canonical/hreflang/og URLs (`holzpalettentara.de`) point to a domain that isn't live. **[needs input: DNS]**
   The deploy must write `CNAME` on every run (`gh-pages -d dist --cname holzpalettentara.de`, or a `CNAME` file
@@ -182,7 +184,7 @@ Recommendations from a fresh source/build review and local DE/FR desktop/mobile/
 - [ ] **Fix the SEO reminder hook** in `.claude/settings.json`. It reads `$CLAUDE_TOOL_INPUT_FILE_PATH` from
   env vars, but Claude Code passes hook input as JSON on stdin, so it probably never fires. It should also
   match `src/**/*.njk` and `content/**/*.json` edits.
-- [ ] **Clean the `gh-pages` branch.** It still publishes stale `.claude/` files and `.gitignore` from when it
+- [x] *(Obsolete: GitHub Pages is unpublished since 2026-12-07.)* **Clean the `gh-pages` branch.** It still publishes stale `.claude/` files and `.gitignore` from when it
   was created. `gh-pages` defaults to `dotfiles: false`, so it never removes them.
 - [x] **Fix `package.json`** — site-kit pipeline, 2026-10-17: new description, no `main`, real scripts (build, dev, serve, check, typecheck).
 - [x] **Stop hard-coding the copyright year** — site-kit pipeline, 2026-10-17: `{{ build.year }}`.

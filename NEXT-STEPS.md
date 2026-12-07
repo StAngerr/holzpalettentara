@@ -16,7 +16,7 @@ The site is fast and technically sound (Lighthouse on the live site: performance
 |---|---|---|
 | 1 | Impressum + privacy page | Required by law; the main real risk today |
 | 2 | Working contact email + phone | The address shown on the site cannot receive mail |
-| 3 | Two switches: force HTTPS, turn off the old GitHub copy | 5 minutes, removes an insecure and a duplicate version |
+| 3 | Force HTTPS (the old GitHub copy is ✅ off since 7 Dec) | 1 minute, removes the unencrypted version |
 | ✅ | Save the work in git | Done 7 Dec 2026: pushed to GitHub |
 | 5 | Accessibility fixes | About half a day, helps real visitors |
 | 6 | Search setup and local presence | Without it Google has little to go on |
@@ -148,7 +148,7 @@ If you want visitor statistics later, use Cloudflare Web Analytics: it works wit
 | What | Where | Why |
 |---|---|---|
 | **Always Use HTTPS** → On | Cloudflare → domain → SSL/TLS → Edge Certificates | `http://holz-paletten-tara.de` still shows the site unencrypted (checked today) |
-| **Turn off the old GitHub Pages site** | GitHub → repository → Settings → Pages | The old copy is still online and tells Google its real address is a domain that doesn't exist |
+| ✅ **Turn off the old GitHub Pages site** | Done 7 Dec 2026 | The old address now answers 404 |
 | ✅ **Commit and push the project** | Done 7 Dec 2026 | Everything is on GitHub (`main`) |
 
 ---
@@ -289,7 +289,7 @@ The build already creates new pages in all four languages. **Needed from the cli
 
 **Why it matters:** if you're unavailable, the client can't change DNS or the website. Either add the client as a member of the Cloudflare account, or move the site to an account the client owns. Write down the logins' owners and the renewal dates.
 
-Also still pointing at the old setup: `npm run deploy` publishes to GitHub Pages, not Cloudflare. I can switch it.
+Also still pointing at the old setup: `npm run deploy` publishes to GitHub Pages, not Cloudflare. I can switch it. Until then, don't run it: it could bring the old GitHub copy back.
 
 ---
 
@@ -311,7 +311,7 @@ Also still pointing at the old setup: `npm run deploy` publishes to GitHub Pages
 
 **Batch 1 — I can do now, no client needed (about 1 day):**
 accessibility fixes (5.2) · video on phones, caching, 404, icons (7) · menu order and labels (6.6) · honeypot (8) · title lengths and the Polish error (6.2) · switch the deploy command to Cloudflare.
-You: the two switches in section 4, and a Safari video test.
+You: Always Use HTTPS (section 4) and a Safari video test.
 
 **Batch 2 — needs the client's facts (2–3 hours after I have them):**
 Impressum · privacy page · form notice · real email and phone · EmailJS recipient and agreement · form test · Search Console and Bing.
